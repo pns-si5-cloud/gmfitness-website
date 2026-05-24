@@ -19,10 +19,10 @@
 html[data-theme="light"] {
   color-scheme: light;
 
-  /* Brand */
-  --color-accent: #e85d04;
-  --color-accent-hover: #d45303;
-  --color-accent-muted: rgba(232, 93, 4, 0.12);
+  /* Brand — Bleu Côte d'Azur */
+  --color-accent: #0284c7;
+  --color-accent-hover: #0369a1;
+  --color-accent-muted: rgba(2, 132, 199, 0.12);
   --color-accent-contrast: #ffffff;
 
   /* Surfaces */
@@ -110,9 +110,9 @@ html[data-theme="dark"],
 html.dark {
   color-scheme: dark;
 
-  --color-accent: #ff6b1a;
-  --color-accent-hover: #ff8533;
-  --color-accent-muted: rgba(255, 107, 26, 0.15);
+  --color-accent: #38bdf8;
+  --color-accent-hover: #7dd3fc;
+  --color-accent-muted: rgba(56, 189, 248, 0.15);
   --color-accent-contrast: #ffffff;
 
   --color-bg: #0d0d0d;
