@@ -167,11 +167,11 @@ export function AppProvider({ children }: AppProviderProps) {
 // Hook pour utiliser le context avec vérification de sécurité
 export function useAppContext() {
   const context = useContext(AppContext);
-  
+
   if (!context) {
     throw new Error('useAppContext must be used within an AppProvider');
   }
-  
+
   return context;
 }
 
@@ -188,40 +188,40 @@ export function useServices() {
 
 export function useContactForm() {
   const { state, dispatch } = useAppContext();
-  
+
   return {
     formState: state.contactForm,
-    updateForm: (data: Partial<ContactFormData>) => 
+    updateForm: (data: Partial<ContactFormData>) =>
       dispatch({ type: 'UPDATE_CONTACT_FORM', payload: data }),
-    setStatus: (status: FormStatus) => 
+    setStatus: (status: FormStatus) =>
       dispatch({ type: 'SET_CONTACT_FORM_STATUS', payload: status }),
-    setErrors: (errors: Partial<ContactFormData>) => 
+    setErrors: (errors: Partial<ContactFormData>) =>
       dispatch({ type: 'SET_CONTACT_FORM_ERRORS', payload: errors }),
-    touchField: (field: keyof ContactFormData) => 
+    touchField: (field: keyof ContactFormData) =>
       dispatch({ type: 'TOUCH_CONTACT_FORM_FIELD', payload: field }),
-    resetForm: () => 
+    resetForm: () =>
       dispatch({ type: 'RESET_CONTACT_FORM' })
   };
 }
 
 export function useAppError() {
   const { state, dispatch } = useAppContext();
-  
+
   return {
     error: state.error,
-    setError: (error: string | null) => 
+    setError: (error: string | null) =>
       dispatch({ type: 'SET_ERROR', payload: error }),
-    clearError: () => 
+    clearError: () =>
       dispatch({ type: 'SET_ERROR', payload: null })
   };
 }
 
 export function useAppLoading() {
   const { state, dispatch } = useAppContext();
-  
+
   return {
     isLoading: state.isLoading,
-    setLoading: (loading: boolean) => 
+    setLoading: (loading: boolean) =>
       dispatch({ type: 'SET_LOADING', payload: loading })
   };
 }

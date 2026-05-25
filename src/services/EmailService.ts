@@ -29,15 +29,15 @@ export class EmailJSProvider implements EmailProvider {
     try {
       // Import EmailJS statically at the top of file instead
       const emailjs = await import('@emailjs/browser');
-      
-      console.log('📧 Début envoi EmailJS...');
-      console.log('📧 Configuration:', {
+
+      console.log(' Début envoi EmailJS...');
+      console.log(' Configuration:', {
         service: this.serviceId,
         coachTemplate: this.coachTemplateId,
         clientTemplate: this.clientTemplateId,
         publicKey: this.publicKey?.substring(0, 5) + '...' // Log partial key for security
       });
-      console.log('📧 Data:', { name: data.name, email: data.email, service: data.service });
+      console.log(' Data:', { name: data.name, email: data.email, service: data.service });
 
       // Initialize EmailJS with public key
       emailjs.default.init(this.publicKey);
@@ -53,10 +53,10 @@ export class EmailJSProvider implements EmailProvider {
         time: new Date().toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })
       };
 
-      console.log('📧 Template params:', templateParams);
+      console.log(' Template params:', templateParams);
 
       // Envoi 1: Email au coach (notification)
-      console.log('📧 Envoi email coach...');
+      console.log(' Envoi email coach...');
       const coachResult = await emailjs.default.send(
         this.serviceId,
         this.coachTemplateId,
@@ -66,10 +66,10 @@ export class EmailJSProvider implements EmailProvider {
         }
       );
 
-      console.log('✅ Email coach envoyé:', coachResult);
+      console.log(' Email coach envoyé:', coachResult);
 
       // Envoi 2: Auto-reply au client
-      console.log('📧 Envoi email client...');
+      console.log(' Envoi email client...');
       const clientResult = await emailjs.default.send(
         this.serviceId,
         this.clientTemplateId,
@@ -79,11 +79,11 @@ export class EmailJSProvider implements EmailProvider {
         }
       );
 
-      console.log('✅ Email client envoyé:', clientResult);
+      console.log(' Email client envoyé:', clientResult);
 
       return {
         success: true,
-        message: '📧 Emails envoyés avec succès ! Coach notifié + Client confirmé.',
+        message: ' Emails envoyés avec succès ! Coach notifié + Client confirmé.',
         data: {
           coachEmailId: coachResult.text,
           clientEmailId: clientResult.text
@@ -91,11 +91,11 @@ export class EmailJSProvider implements EmailProvider {
       };
 
     } catch (error) {
-      console.error('❌ Erreur EmailJS complète:', error);
-      console.error('❌ Error name:', error.name);
-      console.error('❌ Error message:', error.message);
-      console.error('❌ Error stack:', error.stack);
-      
+      console.error(' Erreur EmailJS complète:', error);
+      console.error(' Error name:', error.name);
+      console.error(' Error message:', error.message);
+      console.error(' Error stack:', error.stack);
+
       return {
         success: false,
         error: error instanceof Error ? `EmailJS Error: ${error.message}` : 'Erreur EmailJS inconnue'
@@ -195,10 +195,10 @@ export class EmailService {
       if (!provider) {
         // Provider par défaut - REAL EmailJS avec vos clés
         provider = new EmailJSProvider(
-          'service_kkc0gz7',        // Votre Service ID
-          'template_cw3v3oy',       // Template coach (notification)
-          'template_zjtnp3j',       // Template client (auto-reply)
-          'JYVZuZEWM9bElEb_B'       // Votre Public Key
+          'service_kkc0gz7', // Votre Service ID
+          'template_cw3v3oy', // Template coach (notification)
+          'template_zjtnp3j', // Template client (auto-reply)
+          'JYVZuZEWM9bElEb_B' // Votre Public Key
         );
       }
       EmailService.instance = new EmailService(provider);

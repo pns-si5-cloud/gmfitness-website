@@ -150,7 +150,7 @@ export default function VideoSection() {
                 onClick={() => setSelectedVideo(null)}
                 aria-label="Fermer la vidéo"
               >
-                ✕
+
               </button>
             </div>
             <div className="p-4">

@@ -27,7 +27,7 @@ export function useContactForm() {
    */
   const updateField = useCallback((field: keyof ContactFormData, value: string) => {
     updateForm({ [field]: value });
-    
+
     // Validation en temps réel si le champ a été touché
     if (formState.touchedFields.has(field)) {
       validateField(field, value);
@@ -78,7 +78,7 @@ export function useContactForm() {
    */
   const validateForm = useCallback((): boolean => {
     const validation = validationService.validateContactForm(formState.data);
-    
+
     if (!validation.isValid) {
       // Convertit les erreurs en format pour le state
       const fieldErrors: Partial<ContactFormData> = {};
@@ -89,7 +89,7 @@ export function useContactForm() {
         else if (error.includes('message')) fieldErrors.message = error;
         else if (error.includes('service')) fieldErrors.service = error;
       });
-      
+
       setErrors(fieldErrors);
       return false;
     }
@@ -123,8 +123,8 @@ export function useContactForm() {
       }
     } catch (error) {
       setStatus('error');
-      setErrors({ 
-        message: error instanceof Error ? error.message : 'Erreur inattendue' 
+      setErrors({
+        message: error instanceof Error ? error.message : 'Erreur inattendue'
       });
       return false;
     }
@@ -159,7 +159,7 @@ export function useContactForm() {
     const hasData = formState.data.name && formState.data.email && formState.data.phone && formState.data.service;
     const hasNoErrors = Object.keys(formState.errors).length === 0;
     const isNotSubmitting = formState.status !== 'submitting';
-    
+
     return !!(hasData && hasNoErrors && isNotSubmitting);
   }, [formState]);
 
@@ -169,13 +169,13 @@ export function useContactForm() {
     status: formState.status,
     errors: formState.errors,
     touchedFields: formState.touchedFields,
-    
+
     // Actions
     updateField,
     handleFieldBlur,
     submitForm,
     handleReset,
-    
+
     // Utilitaires
     hasFieldError,
     getFieldError,

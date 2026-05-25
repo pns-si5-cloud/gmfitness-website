@@ -246,7 +246,7 @@ export class FirebaseAuthService {
    */
   addAuthStateListener(callback: (user: FirebaseUser | null) => void): () => void {
     this.authStateListeners.push(callback);
-    
+
     // Retourne une fonction pour supprimer le listener
     return () => {
       const index = this.authStateListeners.indexOf(callback);

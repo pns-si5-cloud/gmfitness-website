@@ -13,7 +13,7 @@ interface SettingsPanelProps {
  * Panneau de paramètres regroupant thème et langue
  * Pattern: Composite + Strategy
  */
-export const SettingsPanel = memo<SettingsPanelProps>(({ 
+export const SettingsPanel = memo<SettingsPanelProps>(({
   variant = 'dropdown',
   className = ''
 }) => {
@@ -66,7 +66,7 @@ export const SettingsPanel = memo<SettingsPanelProps>(({
         onClick={() => setIsOpen(!isOpen)}
         className="
           p-2 rounded-lg
-          bg-gray-100 hover:bg-gray-200 
+          bg-gray-100 hover:bg-gray-200
           dark:bg-gray-800 dark:hover:bg-gray-700
           border border-gray-200 dark:border-gray-700
           transition-all duration-300
@@ -87,11 +87,11 @@ export const SettingsPanel = memo<SettingsPanelProps>(({
           animate={{ rotate: isOpen ? 90 : 0 }}
           transition={{ duration: 0.3 }}
         >
-          <path 
-            strokeLinecap="round" 
-            strokeLinejoin="round" 
-            strokeWidth={2} 
-            d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 100 4m0-4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 100 4m0-4v2m0-6V4" 
+          <path
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            strokeWidth={2}
+            d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 100 4m0-4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 100 4m0-4v2m0-6V4"
           />
         </motion.svg>
       </motion.button>
@@ -115,8 +115,8 @@ export const SettingsPanel = memo<SettingsPanelProps>(({
               exit={{ opacity: 0, y: -10, scale: 0.95 }}
               transition={{ duration: 0.2 }}
               className="
-                absolute top-full mt-2 right-0 
-                bg-white dark:bg-gray-800 
+                absolute top-full mt-2 right-0
+                bg-white dark:bg-gray-800
                 border border-gray-200 dark:border-gray-700
                 rounded-lg shadow-xl
                 w-[320px] max-w-[90vw] z-[9999]

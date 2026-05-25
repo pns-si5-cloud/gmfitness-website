@@ -26,21 +26,21 @@ const firebaseConfig = {
 const validateFirebaseConfig = () => {
   const requiredKeys = [
     'VITE_FIREBASE_API_KEY',
-    'VITE_FIREBASE_AUTH_DOMAIN', 
+    'VITE_FIREBASE_AUTH_DOMAIN',
     'VITE_FIREBASE_PROJECT_ID',
     'VITE_FIREBASE_STORAGE_BUCKET',
     'VITE_FIREBASE_APP_ID'
   ];
 
   const missingKeys = requiredKeys.filter(key => !import.meta.env[key]);
-  
+
   if (missingKeys.length > 0) {
-    console.error('❌ Variables d\'environnement Firebase manquantes:', missingKeys);
-    console.error('📝 Créez un fichier .env.local avec vos credentials Firebase');
+    console.error(' Variables d\'environnement Firebase manquantes:', missingKeys);
+    console.error(' Créez un fichier .env.local avec vos credentials Firebase');
     throw new Error(`Configuration Firebase incomplète: ${missingKeys.join(', ')}`);
   }
 
-  console.log('✅ Configuration Firebase validée');
+  console.log(' Configuration Firebase validée');
 };
 
 /**
@@ -111,8 +111,8 @@ class FirebaseService {
         connectFirestoreEmulator(this._firestore, 'localhost', 8080);
         connectStorageEmulator(this._storage, 'localhost', 9199);
         connectFunctionsEmulator(this._functions, 'localhost', 5001);
-        
-        console.log('🔥 Firebase emulators connected');
+
+        console.log(' Firebase emulators connected');
         this.isEmulatorConnected = true;
       }
     } catch (error) {

@@ -16,7 +16,7 @@ function App() {
           <main>
             <section className="section-padding">
               <h1 className="text-4xl font-bold text-center text-gray-900 dark:text-white">
-                🏋️ GM Fitness Test
+                ️ GM Fitness Test
               </h1>
               <p className="text-center text-gray-600 dark:text-gray-300 mt-4">
                 React app is working! Testing components...

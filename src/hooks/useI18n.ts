@@ -15,12 +15,12 @@ export function useI18n() {
   const changeLanguage = useCallback(async (languageCode: LanguageCode) => {
     try {
       await i18n.changeLanguage(languageCode);
-      
+
       // Met à jour l'attribut lang du document
       if (typeof document !== 'undefined') {
         document.documentElement.lang = languageCode;
       }
-      
+
       return true;
     } catch (error) {
       console.error('Failed to change language:', error);
@@ -35,7 +35,7 @@ export function useI18n() {
     const currentIndex = availableLanguages.findIndex(lang => lang.code === i18n.language);
     const nextIndex = (currentIndex + 1) % availableLanguages.length;
     const nextLanguage = availableLanguages[nextIndex];
-    
+
     return changeLanguage(nextLanguage.code);
   }, [i18n.language, changeLanguage]);
 
@@ -66,8 +66,8 @@ export function useI18n() {
    * Traduction avec fallback et interpolation safe
    */
   const translate = useCallback((
-    key: string, 
-    options?: { 
+    key: string,
+    options?: {
       defaultValue?: string;
       count?: number;
       context?: string;
@@ -86,10 +86,10 @@ export function useI18n() {
    * Traduction avec support des arrays pour les listes
    */
   const translateArray = useCallback((
-    keys: string[], 
+    keys: string[],
     options?: { defaultValues?: string[] }
   ): string[] => {
-    return keys.map((key, index) => 
+    return keys.map((key, index) =>
       translate(key, { defaultValue: options?.defaultValues?.[index] })
     );
   }, [translate]);
@@ -102,7 +102,7 @@ export function useI18n() {
     options?: Intl.DateTimeFormatOptions
   ) => {
     const dateObj = typeof date === 'string' || typeof date === 'number' ? new Date(date) : date;
-    
+
     try {
       return new Intl.DateTimeFormat(i18n.language, {
         year: 'numeric',
@@ -162,30 +162,30 @@ export function useI18n() {
     t: translate,
     changeLanguage,
     toggleLanguage,
-    
+
     // Informations sur la langue
     currentLanguage: i18n.language as LanguageCode,
     getCurrentLanguage,
     getNextLanguage,
     isLanguageSupported,
     availableLanguages,
-    
+
     // Utilitaires de traduction
     translateArray,
-    
+
     // Formatage selon la locale
     formatDate,
     formatNumber,
     formatPrice,
-    
+
     // Propriétés du layout
     textDirection: getTextDirection(),
     isRTL: getTextDirection() === 'rtl',
-    
+
     // État
     isReady,
     isLoading: !isReady,
-    
+
     // Instance i18n brute si nécessaire
     i18n
   };
@@ -196,10 +196,10 @@ export function useI18n() {
  */
 export function useSectionTranslation(section: string) {
   const { t } = useI18n();
-  
+
   const getSectionKey = useCallback((key: string) => `${section}.${key}`, [section]);
-  
-  const translateSection = useCallback((key: string, options?: any) => 
+
+  const translateSection = useCallback((key: string, options?: any) =>
     t(getSectionKey(key), options), [t, getSectionKey]);
 
   return {
@@ -213,14 +213,14 @@ export function useSectionTranslation(section: string) {
  */
 export function useErrorTranslation() {
   const { t } = useI18n();
-  
+
   const translateError = useCallback((
-    errorCode: string, 
+    errorCode: string,
     fallback: string = 'Une erreur inattendue s\'est produite'
   ) => {
     const errorKey = `errors.${errorCode}`;
     const translated = t(errorKey);
-    
+
     // Si la traduction retourne la clé, utilise le fallback
     return translated === errorKey ? fallback : translated;
   }, [t]);

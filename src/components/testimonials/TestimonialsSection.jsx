@@ -20,7 +20,7 @@ const TestimonialsSection = memo(({
       client: {
         name: 'Pierre A.',
         location: 'Côte d\'Azur',
-        photo: '💪',
+        photo: '',
         initials: 'PA'
       },
       rating: 5,
@@ -33,11 +33,11 @@ const TestimonialsSection = memo(({
     },
     {
       id: 2,
-      type: 'google_review', 
+      type: 'google_review',
       client: {
         name: 'Martine P.',
         location: 'Côte d\'Azur',
-        photo: '🌟',
+        photo: '',
         initials: 'MP'
       },
       rating: 5,
@@ -54,7 +54,7 @@ const TestimonialsSection = memo(({
       client: {
         name: 'Laetitia S.',
         location: 'Côte d\'Azur',
-        photo: '🏃‍♀️',
+        photo: '‍️',
         initials: 'LS'
       },
       rating: 5,
@@ -71,7 +71,7 @@ const TestimonialsSection = memo(({
       client: {
         name: 'Karim C.',
         location: 'Côte d\'Azur',
-        photo: '🎯',
+        photo: '',
         initials: 'KC'
       },
       rating: 5,
@@ -105,7 +105,7 @@ const TestimonialsSection = memo(({
       client: {
         name: 'Antoine T.',
         location: 'Côte d\'Azur',
-        photo: '🚀',
+        photo: '',
         initials: 'AT'
       },
       rating: 5,
@@ -122,7 +122,7 @@ const TestimonialsSection = memo(({
       client: {
         name: 'Carla A.',
         location: 'Côte d\'Azur',
-        photo: '💖',
+        photo: '',
         initials: 'CA'
       },
       rating: 5,
@@ -139,18 +139,18 @@ const TestimonialsSection = memo(({
       client: {
         name: 'Darel P.',
         location: 'Côte d\'Azur',
-        photo: '🔥',
+        photo: '',
         initials: 'DP'
       },
       rating: 5,
-      content: 'Très bon coach à l\'écoute, m\'a transformé en l\'espace de 6 mois. Je vous le conseille fortement !! 💪',
+      content: 'Très bon coach à l\'écoute, m\'a transformé en l\'espace de 6 mois. Je vous le conseille fortement !! ',
       date: '2023-12-15',
       verified: true,
       source: 'google',
       tags: ['transformation', '6 mois', 'écoute', 'conseille'],
       featured: true
     },
-    // TÉMOIGNAGES DÉTAILLÉS  
+    // TÉMOIGNAGES DÉTAILLÉS
     {
       id: 10,
       client: {
@@ -178,7 +178,7 @@ const TestimonialsSection = memo(({
       rating: 5,
       content: 'Après une blessure au dos, Guillaume m\'a accompagné dans ma rééducation. Aujourd\'hui je suis plus fort qu\'avant ! Un vrai professionnel.',
       program: 'Rééducation',
-      duration: '6 mois', 
+      duration: '6 mois',
       date: '2024-02-20',
       tags: ['rééducation', 'blessure', 'force'],
       featured: false
@@ -206,7 +206,7 @@ const TestimonialsSection = memo(({
   const renderStars = (rating) =>
     Array.from({ length: 5 }, (_, i) => (
       <span key={i} className={i < rating ? 'text-amber-400' : 'text-[var(--color-border)]'} aria-hidden="true">
-        ★
+
       </span>
     ));
 
@@ -280,13 +280,13 @@ const TestimonialsSection = memo(({
       <div className="flex items-center justify-between text-sm text-gray-500 dark:text-gray-400 border-t border-gray-200 dark:border-gray-600 pt-4">
         <div className="flex items-center space-x-4">
           <span className="flex items-center">
-            🏋️‍♀️ {testimonial.program}
+            ️‍️ {testimonial.program}
           </span>
           <span className="flex items-center">
-            ⏱️ {testimonial.duration}
+            ️ {testimonial.duration}
           </span>
         </div>
-        
+
         <time>{new Date(testimonial.date).toLocaleDateString()}</time>
       </div>
     </article>

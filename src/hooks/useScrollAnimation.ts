@@ -28,7 +28,7 @@ export function useScrollAnimation(
     const observer = new IntersectionObserver(
       ([entry]) => {
         const isIntersecting = entry.isIntersecting;
-        
+
         if (isIntersecting && (!triggerOnce || !hasTriggered)) {
           setIsVisible(true);
           setHasTriggered(true);

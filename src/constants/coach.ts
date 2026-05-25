@@ -40,22 +40,22 @@ export const COACH_DATA: Coach = {
       {
         name: 'Perte de poids',
         description: 'Programmes personnalisés pour une perte de poids saine et durable',
-        icon: '⚖️'
+        icon: '️'
       },
       {
         name: 'Prise de masse',
         description: 'Développement musculaire ciblé avec nutrition adaptée',
-        icon: '💪'
+        icon: ''
       },
       {
         name: 'Préparation physique',
         description: 'Entraînement spécialisé pour athlètes et compétiteurs',
-        icon: '🏃‍♂️'
+        icon: '‍️'
       },
       {
         name: 'Rééducation',
         description: 'Accompagnement post-blessure et renforcement préventif',
-        icon: '🏥'
+        icon: ''
       }
     ],
     achievements: [

@@ -17,7 +17,7 @@ export const Map = memo(({ className = '', height = '400px' }) => {
       address: 'Côte d\'Azur (Mouans-Sartoux, Cannes et environs)',
       type: 'Déplacement à domicile',
       features: ['Chez vous', 'Équipement fourni', 'Flexible'],
-      icon: '🏠'
+      icon: ''
     },
     {
       id: 2,
@@ -25,7 +25,7 @@ export const Map = memo(({ className = '', height = '400px' }) => {
       address: 'Parc départemental de la Valmasque, Valbonne',
       type: 'Entraînement nature',
       features: ['Forêt', 'Parcours trail', 'Air pur', 'Exercices fonctionnels'],
-      icon: '🌲'
+      icon: ''
     },
     {
       id: 3,
@@ -33,7 +33,7 @@ export const Map = memo(({ className = '', height = '400px' }) => {
       address: 'Boulevard de la Croisette, Cannes',
       type: 'Entraînement en extérieur',
       features: ['Vue mer', 'Air pur', 'Sable fin', 'Lever de soleil'],
-      icon: '🏖️'
+      icon: '️'
     },
     {
       id: 4,
@@ -41,7 +41,7 @@ export const Map = memo(({ className = '', height = '400px' }) => {
       address: 'Technopole Sophia Antipolis',
       type: 'Entraînement urbain',
       features: ['Espaces verts', 'Course à pied', 'Stretching', 'Zone moderne'],
-      icon: '🏢'
+      icon: ''
     },
     {
       id: 5,
@@ -49,7 +49,7 @@ export const Map = memo(({ className = '', height = '400px' }) => {
       address: 'Parc de la Croix des Gardes, Cannes',
       type: 'Entraînement nature',
       features: ['Parcours trail', 'Vue panoramique', 'Air pur', 'Exercices fonctionnels'],
-      icon: '🌳'
+      icon: ''
     },
     {
       id: 6,
@@ -57,7 +57,7 @@ export const Map = memo(({ className = '', height = '400px' }) => {
       address: 'Jardins publics de Grasse',
       type: 'Entraînement en ville',
       features: ['Parcs urbains', 'Air parfumé', 'Vue panoramique', 'Accessibilité'],
-      icon: '🌸'
+      icon: ''
     }
   ];
 
@@ -67,7 +67,7 @@ export const Map = memo(({ className = '', height = '400px' }) => {
   return (
     <div className={`space-y-6 ${className}`}>
       {/* Carte interactive */}
-      <motion.div 
+      <motion.div
         className="relative rounded-xl overflow-hidden shadow-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800"
         initial={{ opacity: 0, y: 30 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -86,7 +86,7 @@ export const Map = memo(({ className = '', height = '400px' }) => {
           title={t('map.title', 'Lieux de séances')}
           className="dark:hue-rotate-180 dark:invert"
         ></iframe>
-        
+
         {/* Overlay avec informations */}
         <div className="absolute top-4 left-4 bg-white/95 dark:bg-gray-800/95 backdrop-blur-sm rounded-lg shadow-lg p-3 max-w-xs border border-gray-200/50 dark:border-gray-700/50">
           <h4 className="font-semibold text-gray-900 dark:text-white text-sm mb-1">
@@ -100,7 +100,7 @@ export const Map = memo(({ className = '', height = '400px' }) => {
         {/* Statistiques */}
         <div className="absolute bottom-4 right-4 bg-white/95 dark:bg-gray-800/95 backdrop-blur-sm rounded-lg shadow-lg p-3 border border-gray-200/50 dark:border-gray-700/50">
           <div className="flex items-center space-x-2 text-xs">
-            <span className="text-primary-500">📍</span>
+            <span className="text-primary-500"></span>
             <span className="text-gray-700 dark:text-gray-300 font-medium">
               {sessionLocations.length} {t('map.locations_count', 'lieux disponibles')}
             </span>
@@ -109,7 +109,7 @@ export const Map = memo(({ className = '', height = '400px' }) => {
       </motion.div>
 
       {/* Liste des lieux avec détails */}
-      <motion.div 
+      <motion.div
         className="grid md:grid-cols-3 gap-6"
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -138,7 +138,7 @@ export const Map = memo(({ className = '', height = '400px' }) => {
 
             <div className="space-y-2 mb-4">
               <div className="flex items-start space-x-2">
-                <span className="text-gray-500 dark:text-gray-400 mt-0.5">📍</span>
+                <span className="text-gray-500 dark:text-gray-400 mt-0.5"></span>
                 <p className="text-sm text-gray-600 dark:text-gray-300">
                   {location.address}
                 </p>
@@ -151,7 +151,7 @@ export const Map = memo(({ className = '', height = '400px' }) => {
               </h4>
               {Array.isArray(location.features) ? location.features.map((feature, idx) => (
                 <div key={idx} className="flex items-center text-xs text-gray-700 dark:text-gray-300">
-                  <span className="text-green-500 dark:text-green-400 mr-2">✓</span>
+                  <span className="text-green-500 dark:text-green-400 mr-2"></span>
                   {feature}
                 </div>
               )) : (
@@ -162,7 +162,7 @@ export const Map = memo(({ className = '', height = '400px' }) => {
             </div>
 
             <div className="mt-4 pt-4 border-t border-gray-200 dark:border-gray-700">
-              <button 
+              <button
                 className="w-full text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 text-sm font-medium transition-colors duration-200"
                 onClick={() => {
                   const query = encodeURIComponent(location.address);
@@ -185,7 +185,7 @@ export const Map = memo(({ className = '', height = '400px' }) => {
         viewport={{ once: true }}
       >
         <div className="flex items-start space-x-3">
-          <span className="text-2xl">🚗</span>
+          <span className="text-2xl"></span>
           <div>
             <h4 className="font-semibold text-blue-900 dark:text-blue-300 mb-2">
               {t('map.travel.title', 'Zone de déplacement')}

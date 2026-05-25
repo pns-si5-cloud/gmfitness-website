@@ -22,7 +22,7 @@ export function useTestimonials() {
     try {
       // Simulation d'un délai d'API
       await new Promise(resolve => setTimeout(resolve, 500));
-      
+
       // Utiliser les données d'exemple pour l'instant
       const mockTestimonials = SAMPLE_TESTIMONIALS.map((testimonial, index) => ({
         ...testimonial,
@@ -33,7 +33,7 @@ export function useTestimonials() {
       }));
 
       setTestimonials(mockTestimonials);
-      
+
       // Calculer les témoignages featured
       const featured = mockTestimonials.filter(t => t.featured);
       setFeaturedTestimonials(featured);
@@ -41,7 +41,7 @@ export function useTestimonials() {
       // Calculer les stats
       const totalRating = mockTestimonials.reduce((sum, t) => sum + t.rating, 0);
       const avgRating = mockTestimonials.length > 0 ? totalRating / mockTestimonials.length : 0;
-      
+
       setStats({
         totalTestimonials: mockTestimonials.length,
         averageRating: avgRating,
@@ -93,7 +93,7 @@ export function useTestimonials() {
    */
   const getPopularTags = useCallback((limit = 10) => {
     const tagCounts = {};
-    
+
     testimonials.forEach(testimonial => {
       if (testimonial.tags) {
         testimonial.tags.forEach(tag => {

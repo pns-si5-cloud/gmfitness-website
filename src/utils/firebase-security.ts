@@ -8,7 +8,7 @@
  * Pattern: Guard Clauses + Validation
  */
 export class FirebaseSecurityUtils {
-  
+
   /**
    * Valide qu'un utilisateur peut créer un témoignage
    */
@@ -21,11 +21,11 @@ export class FirebaseSecurityUtils {
     // Validation des champs obligatoires
     const requiredFields = ['clientName', 'rating', 'content', 'serviceType'];
     const missingFields = requiredFields.filter(field => !testimonialData[field]);
-    
+
     if (missingFields.length > 0) {
-      return { 
-        isValid: false, 
-        error: `Champs manquants: ${missingFields.join(', ')}` 
+      return {
+        isValid: false,
+        error: `Champs manquants: ${missingFields.join(', ')}`
       };
     }
 
@@ -36,9 +36,9 @@ export class FirebaseSecurityUtils {
 
     // Validation de la longueur du contenu
     if (testimonialData.content.length < 10 || testimonialData.content.length > 1000) {
-      return { 
-        isValid: false, 
-        error: 'Le contenu doit faire entre 10 et 1000 caractères' 
+      return {
+        isValid: false,
+        error: 'Le contenu doit faire entre 10 et 1000 caractères'
       };
     }
 
@@ -66,9 +66,9 @@ export class FirebaseSecurityUtils {
     ];
 
     if (!allowedTypes.includes(file.type)) {
-      return { 
-        isValid: false, 
-        error: 'Type de fichier non autorisé' 
+      return {
+        isValid: false,
+        error: 'Type de fichier non autorisé'
       };
     }
 
@@ -116,7 +116,7 @@ export class FirebaseSecurityUtils {
     // Ajoute timestamp et userId pour éviter les collisions
     const timestamp = Date.now();
     const userPrefix = userId.substring(0, 8);
-    
+
     return `${userPrefix}_${timestamp}_${safeName}`;
   }
 
@@ -124,8 +124,8 @@ export class FirebaseSecurityUtils {
    * Vérifie si l'environnement est sécurisé
    */
   static isSecureEnvironment(): boolean {
-    return typeof window !== 'undefined' && 
-           (window.location.protocol === 'https:' || 
+    return typeof window !== 'undefined' &&
+           (window.location.protocol === 'https:' ||
             window.location.hostname === 'localhost');
   }
 
@@ -138,16 +138,16 @@ export class FirebaseSecurityUtils {
         // Masque les champs sensibles
         const sanitizedData = { ...data };
         const sensitiveFields = ['password', 'email', 'phone', 'apiKey', 'token'];
-        
+
         sensitiveFields.forEach(field => {
           if (sanitizedData[field]) {
             sanitizedData[field] = '***MASKED***';
           }
         });
-        
-        console.log(`🔐 ${message}`, sanitizedData);
+
+        console.log(` ${message}`, sanitizedData);
       } else {
-        console.log(`🔐 ${message}`);
+        console.log(` ${message}`);
       }
     }
   }
@@ -159,7 +159,7 @@ export class FirebaseSecurityUtils {
 export const useFirebaseSecurity = () => {
   const isSecure = FirebaseSecurityUtils.isSecureEnvironment();
   const environment = import.meta.env.VITE_ENVIRONMENT || 'development';
-  
+
   const logSecureOperation = (operation: string, data?: any) => {
     FirebaseSecurityUtils.secureLog(`Firebase ${operation}`, data);
   };

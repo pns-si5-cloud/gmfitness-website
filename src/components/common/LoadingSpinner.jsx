@@ -38,15 +38,15 @@ export const LoadingSpinner = memo(({
     <div className={`flex flex-col items-center justify-center ${className}`}>
       <motion.div
         className={`
-          ${sizeClasses[size]} 
-          border-2 border-t-transparent 
-          ${colorClasses[color]} 
+          ${sizeClasses[size]}
+          border-2 border-t-transparent
+          ${colorClasses[color]}
           rounded-full
         `}
         variants={spinVariants}
         animate="animate"
       />
-      
+
       {message && (
         <motion.p
           className={`mt-2 text-sm ${

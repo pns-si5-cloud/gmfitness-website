@@ -12,23 +12,23 @@ interface ThemeToggleProps {
  * Composant de sélection de thème avec animations
  * Pattern: Strategy + State Machine + Presentation Component
  */
-export const ThemeToggle = memo<ThemeToggleProps>(({ 
-  variant = 'button', 
+export const ThemeToggle = memo<ThemeToggleProps>(({
+  variant = 'button',
   size = 'md',
-  className = '' 
+  className = ''
 }) => {
   const { theme, setTheme, resolvedTheme, toggleTheme, getThemeIcon } = useTheme();
 
   const sizes = {
     sm: 'w-8 h-8 text-sm',
-    md: 'w-10 h-10 text-base', 
+    md: 'w-10 h-10 text-base',
     lg: 'w-12 h-12 text-lg'
   };
 
   const themes: Array<{ mode: ThemeMode; label: string; icon: string }> = [
-    { mode: 'light', label: 'Clair', icon: '☀️' },
-    { mode: 'dark', label: 'Sombre', icon: '🌙' },
-    { mode: 'system', label: 'Système', icon: '🖥️' },
+    { mode: 'light', label: 'Clair', icon: '️' },
+    { mode: 'dark', label: 'Sombre', icon: '' },
+    { mode: 'system', label: 'Système', icon: '️' },
   ];
 
   if (variant === 'button') {
@@ -36,9 +36,9 @@ export const ThemeToggle = memo<ThemeToggleProps>(({
       <motion.button
         onClick={toggleTheme}
         className={`
-          ${sizes[size]} 
+          ${sizes[size]}
           relative flex items-center justify-center
-          bg-gray-100 hover:bg-gray-200 
+          bg-gray-100 hover:bg-gray-200
           dark:bg-gray-800 dark:hover:bg-gray-700
           border border-gray-200 dark:border-gray-700
           rounded-lg transition-all duration-300
@@ -91,13 +91,13 @@ export const ThemeToggle = memo<ThemeToggleProps>(({
           </option>
         ))}
       </motion.select>
-      
+
       {/* Icône dropdown */}
       <div className="absolute inset-y-0 right-0 flex items-center pr-2 pointer-events-none">
-        <svg 
-          className="w-4 h-4 text-gray-500 dark:text-gray-400" 
-          fill="none" 
-          stroke="currentColor" 
+        <svg
+          className="w-4 h-4 text-gray-500 dark:text-gray-400"
+          fill="none"
+          stroke="currentColor"
           viewBox="0 0 24 24"
         >
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
@@ -117,22 +117,22 @@ export const ThemeSelector = memo(() => {
   const [isOpen, setIsOpen] = React.useState(false);
 
   const themes: Array<{ mode: ThemeMode; label: string; icon: string; description: string }> = [
-    { 
-      mode: 'light', 
-      label: 'Clair', 
-      icon: '☀️',
+    {
+      mode: 'light',
+      label: 'Clair',
+      icon: '️',
       description: 'Thème clair permanent'
     },
-    { 
-      mode: 'dark', 
-      label: 'Sombre', 
-      icon: '🌙',
+    {
+      mode: 'dark',
+      label: 'Sombre',
+      icon: '',
       description: 'Thème sombre permanent'
     },
-    { 
-      mode: 'system', 
-      label: 'Système', 
-      icon: '🖥️',
+    {
+      mode: 'system',
+      label: 'Système',
+      icon: '️',
       description: 'Suit les préférences du système'
     },
   ];
@@ -145,7 +145,7 @@ export const ThemeSelector = memo(() => {
         onClick={() => setIsOpen(!isOpen)}
         className="
           flex items-center space-x-2 px-3 py-2
-          bg-gray-100 hover:bg-gray-200 
+          bg-gray-100 hover:bg-gray-200
           dark:bg-gray-800 dark:hover:bg-gray-700
           border border-gray-200 dark:border-gray-700
           rounded-lg transition-all duration-300
@@ -178,8 +178,8 @@ export const ThemeSelector = memo(() => {
           exit={{ opacity: 0, y: -10, scale: 0.95 }}
           transition={{ duration: 0.2 }}
           className="
-            absolute top-full mt-2 right-0 
-            bg-white dark:bg-gray-800 
+            absolute top-full mt-2 right-0
+            bg-white dark:bg-gray-800
             border border-gray-200 dark:border-gray-700
             rounded-lg shadow-lg
             min-w-[200px] z-50
@@ -193,7 +193,7 @@ export const ThemeSelector = memo(() => {
                 setIsOpen(false);
               }}
               className={`
-                w-full text-left px-4 py-3 
+                w-full text-left px-4 py-3
                 hover:bg-gray-50 dark:hover:bg-gray-700
                 transition-colors duration-200
                 first:rounded-t-lg last:rounded-b-lg

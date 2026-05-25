@@ -48,7 +48,7 @@ export const TestimonialCard = memo(({
         </>
       );
     }
-    
+
     return (
       <>
         {testimonial.content}
@@ -103,7 +103,7 @@ export const TestimonialCard = memo(({
             </div>
           )}
         </div>
-        
+
         <div className="flex-1 min-w-0">
           <h3 className="font-semibold text-gray-900 dark:text-white truncate">
             {testimonial.client.name}
@@ -169,7 +169,7 @@ export const TestimonialCard = memo(({
       {testimonial.results && Object.keys(testimonial.results).length > 0 && (
         <div className="bg-gray-50 dark:bg-gray-700 rounded-lg p-4 mb-4">
           <h4 className="font-medium text-gray-900 dark:text-white mb-2">
-            📊 {t('testimonials.results.title', 'Résultats obtenus')}
+             {t('testimonials.results.title', 'Résultats obtenus')}
           </h4>
           <div className="grid grid-cols-2 gap-3">
             {Object.entries(testimonial.results).map(([key, value]) => (
@@ -191,16 +191,16 @@ export const TestimonialCard = memo(({
         <div className="flex items-center space-x-4">
           {testimonial.program && (
             <span className="flex items-center">
-              🏋️‍♀️ {testimonial.program}
+              ️‍️ {testimonial.program}
             </span>
           )}
           {testimonial.duration && (
             <span className="flex items-center">
-              ⏱️ {testimonial.duration}
+              ️ {testimonial.duration}
             </span>
           )}
         </div>
-        
+
         <time dateTime={testimonial.date}>
           {formatDate ? formatDate(testimonial.date) : new Date(testimonial.date).toLocaleDateString()}
         </time>

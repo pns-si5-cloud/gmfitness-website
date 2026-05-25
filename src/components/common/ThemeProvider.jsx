@@ -12,34 +12,34 @@ export const ThemeProvider = ({ children }) => {
     // Force l'application du thème au DOM
     const applyTheme = () => {
       const root = document.documentElement;
-      
+
       // Supprime toutes les classes de thème existantes
       root.classList.remove('light', 'dark');
-      
+
       // Applique le thème résolu
       root.classList.add(resolvedTheme);
-      
+
       // Met à jour l'attribut data-theme
       root.setAttribute('data-theme', resolvedTheme);
-      
+
       // Met à jour la couleur de la barre d'état mobile
       const metaThemeColor = document.querySelector('meta[name="theme-color"]');
       if (metaThemeColor) {
         metaThemeColor.setAttribute(
-          'content', 
+          'content',
           resolvedTheme === 'dark' ? '#111827' : '#ffffff'
         );
       }
 
-      console.log(`🎨 Thème appliqué: ${resolvedTheme}`);
+      console.log(` Thème appliqué: ${resolvedTheme}`);
     };
 
     // Applique immédiatement
     applyTheme();
-    
+
     // Applique après un court délai pour s'assurer que React a terminé le rendu
     const timer = setTimeout(applyTheme, 100);
-    
+
     return () => clearTimeout(timer);
   }, [resolvedTheme]);
 
@@ -49,7 +49,7 @@ export const ThemeProvider = ({ children }) => {
       const observer = new MutationObserver((mutations) => {
         mutations.forEach((mutation) => {
           if (mutation.type === 'attributes' && mutation.attributeName === 'class') {
-            console.log('🔍 Classes HTML:', document.documentElement.className);
+            console.log(' Classes HTML:', document.documentElement.className);
           }
         });
       });

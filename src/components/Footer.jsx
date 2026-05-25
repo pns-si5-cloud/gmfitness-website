@@ -15,11 +15,11 @@ const Footer = () => {
         // Gérer la soumission du formulaire
         const successMsg = document.getElementById('success-message');
         const errorMsg = document.getElementById('error-message');
-        
+
         // Masquer les messages existants
         successMsg?.classList.add('hidden');
         errorMsg?.classList.add('hidden');
-        
+
         // Simuler un délai pour les réponses serveur
         setTimeout(() => {
           // En cas de succès (le script Sendinblue gère la vraie logique)
@@ -33,7 +33,7 @@ const Footer = () => {
     const handleFormError = () => {
       const errorMsg = document.getElementById('error-message');
       const successMsg = document.getElementById('success-message');
-      
+
       successMsg?.classList.add('hidden');
       errorMsg?.classList.remove('hidden');
     };
@@ -41,7 +41,7 @@ const Footer = () => {
     // Écouter les événements du formulaire
     document.addEventListener('submit', handleFormSubmit);
     window.addEventListener('sib-form-error', handleFormError);
-    
+
     return () => {
       document.removeEventListener('submit', handleFormSubmit);
       window.removeEventListener('sib-form-error', handleFormError);
@@ -91,18 +91,18 @@ const Footer = () => {
                   {t('footer.brand.description')}
                 </p>
               </div>
-              
+
               <div className="space-y-3">
                 <div className="flex items-center text-sm text-gray-300">
-                  <span className="mr-3 text-primary-400">📍</span>
+                  <span className="mr-3 text-primary-400"></span>
                   <span>{t('footer.brand.location')}</span>
                 </div>
                 <div className="flex items-center text-sm text-gray-300">
-                  <span className="mr-3 text-primary-400">📞</span>
+                  <span className="mr-3 text-primary-400"></span>
                   <span>{t('footer.brand.phone')}</span>
                 </div>
                 <div className="flex items-center text-sm text-gray-300">
-                  <span className="mr-3 text-primary-400">✉️</span>
+                  <span className="mr-3 text-primary-400">️</span>
                   <span>{t('footer.brand.email')}</span>
                 </div>
               </div>
@@ -165,12 +165,12 @@ const Footer = () => {
               className="space-y-4 lg:col-span-1"
             >
               <h4 className="text-lg font-semibold mb-6 text-white">Restez Connecté</h4>
-              
+
               <div className="mb-6">
                 <p className="text-gray-300 mb-4 text-sm">
                   Recevez mes conseils fitness et nutrition chaque semaine
                 </p>
-                
+
                 {/* Newsletter Sendinblue/Brevo - Native Integration */}
                 <div className="w-full max-w-md mx-auto lg:mx-0">
                   <div id="sib-form-container" className="sib-form-container">
@@ -181,7 +181,7 @@ const Footer = () => {
                           <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
                         </svg>
                         <span className="text-sm text-green-600 dark:text-green-400 font-medium">
-                          Votre inscription est confirmée ! 🎉
+                          Votre inscription est confirmée !
                         </span>
                       </div>
                     </div>
@@ -200,7 +200,7 @@ const Footer = () => {
 
                     {/* Newsletter Form */}
                     <form id="sib-form" method="POST" action="https://15e78585.sibforms.com/serve/MUIFAOR33He0VWnsOQmpAvAtRpFiMsvng1pHRsBHghAl2ajsEQNwtlKnYSh6H-vVyzcH2LENvwVsCEB5WLyPex6fk1blDa7YXDcQxTd8_rwu_yIqwh8xQJbc8sZZ1VIRITfktw1Db2nW894YDTWc7RacalYRm9knk-9mwS6G3Ck-3zY5fRmaX_SvN4eIgHUn5L0cwcNVMB3Gfgt_" data-type="subscription" noValidate>
-                      
+
                       {/* Email Input */}
                       <div className="mb-4">
                         <label htmlFor="EMAIL" className="block text-sm font-medium text-gray-300 mb-2">
@@ -225,7 +225,7 @@ const Footer = () => {
                         whileHover={{ scale: 1.02 }}
                         whileTap={{ scale: 0.98 }}
                       >
-                        <span className="mr-2">📧</span>
+                        <span className="mr-2"></span>
                         S'inscrire à la Newsletter
                       </motion.button>
 
@@ -239,7 +239,7 @@ const Footer = () => {
 
                               <div>
                 <p className="text-gray-300 mb-4 text-sm">Suivez-nous</p>
-                <SocialIcons 
+                <SocialIcons
                   platforms={['facebook', 'tiktok', 'instagram', 'whatsapp', 'youtube']}
                   variant="footer"
                   showLabels={false}
@@ -261,7 +261,7 @@ const Footer = () => {
             <div className="text-sm text-gray-300">
               © {currentYear} GML Fitness. Tous droits réservés.
             </div>
-            
+
             <div className="flex flex-wrap justify-center gap-4 text-sm">
               {footerLinks.legal.map((link, index) => (
                 <motion.a
@@ -275,7 +275,7 @@ const Footer = () => {
               ))}
             </div>
           </div>
-          
+
           <div className="mt-6 text-center">
             <motion.a
               href="#accueil"

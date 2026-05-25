@@ -22,7 +22,7 @@ export class ErrorBoundary extends Component {
     });
 
     console.error('ErrorBoundary caught an error:', error, errorInfo);
-    
+
     if (this.props.onError) {
       this.props.onError(error, errorInfo);
     }
@@ -54,25 +54,25 @@ export class ErrorBoundary extends Component {
           <div className="text-center max-w-md">
             <motion.div
               className="text-6xl mb-6"
-              animate={{ 
+              animate={{
                 scale: [1, 1.1, 1],
                 rotate: [0, 5, -5, 0]
               }}
-              transition={{ 
+              transition={{
                 duration: 2,
                 repeat: Infinity,
                 repeatType: "reverse"
               }}
             >
-              🚨
+
             </motion.div>
-            
+
             <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">
               Oops ! Une erreur s'est produite
             </h2>
-            
+
             <p className="text-gray-600 dark:text-gray-400 mb-6">
-              Ne vous inquiétez pas, notre équipe technique a été notifiée. 
+              Ne vous inquiétez pas, notre équipe technique a été notifiée.
               Vous pouvez essayer de recharger la page ou revenir plus tard.
             </p>
 
@@ -85,7 +85,7 @@ export class ErrorBoundary extends Component {
               >
                 Réessayer
               </motion.button>
-              
+
               <motion.button
                 onClick={() => window.location.reload()}
                 className="btn-secondary w-full"

@@ -50,7 +50,7 @@ export function useAuth() {
 
     try {
       const result = await authService.signUp(email, password, profileData);
-      
+
       if (!result.success) {
         setError(result.error || 'Erreur lors de l\'inscription');
       }
@@ -80,7 +80,7 @@ export function useAuth() {
 
     try {
       const result = await authService.signIn(email, password);
-      
+
       if (!result.success) {
         setError(result.error || 'Erreur lors de la connexion');
       }
@@ -107,7 +107,7 @@ export function useAuth() {
 
     try {
       const result = await authService.signOut();
-      
+
       if (!result.success) {
         setError(result.error || 'Erreur lors de la déconnexion');
       }
@@ -136,7 +136,7 @@ export function useAuth() {
 
     try {
       const result = await authService.resetPassword(email);
-      
+
       if (!result.success) {
         setError(result.error || 'Erreur lors de la réinitialisation');
       }
@@ -172,7 +172,7 @@ export function useAuth() {
 
     try {
       const result = await authService.updateUserProfile(user.uid, updates);
-      
+
       if (result.success && result.data) {
         setUserProfile(result.data);
       } else {
@@ -200,11 +200,11 @@ export function useAuth() {
 
     setLoading(true);
     const profileResult = await authService.getUserProfile(user.uid);
-    
+
     if (profileResult.success && profileResult.data) {
       setUserProfile(profileResult.data);
     }
-    
+
     setLoading(false);
   }, [user, authService]);
 

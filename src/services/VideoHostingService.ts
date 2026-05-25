@@ -1,8 +1,8 @@
-import { 
-  VideoTestimonial, 
-  VideoHostingPlatform, 
+import {
+  VideoTestimonial,
+  VideoHostingPlatform,
   VideoUploadProgress,
-  VideoHostingConfig 
+  VideoHostingConfig
 } from '@/types/testimonials';
 import { ApiResponse } from '@/types/common';
 import { storage } from '@/config/firebase';
@@ -26,7 +26,7 @@ export class FirebaseVideoProvider implements VideoHostingProvider {
   constructor(private config: VideoHostingConfig['firebase']) {}
 
   async upload(
-    file: File, 
+    file: File,
     onProgress?: (progress: VideoUploadProgress) => void
   ): Promise<ApiResponse<VideoTestimonial>> {
     try {
@@ -71,10 +71,10 @@ export class FirebaseVideoProvider implements VideoHostingProvider {
           async () => {
             try {
               const downloadURL = await getDownloadURL(uploadTask.snapshot.ref);
-              
+
               // Générer une miniature (placeholder pour l'instant)
               const thumbnail = this.generateThumbnail(downloadURL);
-              
+
               const videoTestimonial: VideoTestimonial = {
                 url: downloadURL,
                 thumbnail,
@@ -127,7 +127,7 @@ export class FirebaseVideoProvider implements VideoHostingProvider {
       const videoRef = ref(storage, videoId);
       // Note: deleteObject n'est pas encore implémenté dans cette version
       // await deleteObject(videoRef);
-      
+
       return {
         success: true,
         data: true,
@@ -144,7 +144,7 @@ export class FirebaseVideoProvider implements VideoHostingProvider {
   private validateFile(file: File): boolean {
     const maxSize = (this.config?.maxFileSize || 100) * 1024 * 1024; // MB en bytes
     const validTypes = ['video/mp4', 'video/webm', 'video/ogg', 'video/avi', 'video/mov'];
-    
+
     return file.size <= maxSize && validTypes.includes(file.type);
   }
 
@@ -222,7 +222,7 @@ export class VimeoVideoProvider implements VideoHostingProvider {
  */
 export class VideoHostingFactory {
   static createProvider(
-    platform: VideoHostingPlatform, 
+    platform: VideoHostingPlatform,
     config: VideoHostingConfig
   ): VideoHostingProvider {
     switch (platform) {

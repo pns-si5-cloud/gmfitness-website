@@ -1,13 +1,13 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { 
-  FaFacebookF, 
-  FaInstagram, 
-  FaTwitter, 
-  FaWhatsapp, 
-  FaYoutube, 
-  FaTiktok, 
-  FaLinkedinIn 
+import {
+  FaFacebookF,
+  FaInstagram,
+  FaTwitter,
+  FaWhatsapp,
+  FaYoutube,
+  FaTiktok,
+  FaLinkedinIn
 } from 'react-icons/fa';
 
 /**
@@ -20,7 +20,7 @@ export const SocialIcons = ({
   showLabels = true,
   className = ''
 }) => {
-  
+
   const socialPlatforms = {
     facebook: {
       icon: FaFacebookF,
@@ -116,8 +116,8 @@ export const SocialIcons = ({
             target="_blank"
             rel="noopener noreferrer"
             className={`${styles.button} flex items-center justify-center transition-all duration-300 ${
-              variant === 'footer' 
-                ? social.color 
+              variant === 'footer'
+                ? social.color
                 : variant === 'default'
                   ? `group ${social.color}`
                   : social.color
@@ -127,8 +127,8 @@ export const SocialIcons = ({
             title={social.label}
           >
             <IconComponent className={`${styles.icon} ${
-              variant === 'footer' 
-                ? 'text-white' 
+              variant === 'footer'
+                ? 'text-white'
                 : variant === 'default'
                   ? 'text-gray-600 dark:text-white group-hover:text-white'
                   : 'text-white'
@@ -149,7 +149,7 @@ export const SocialIcons = ({
  * Bouton WhatsApp flottant
  * Pattern: Fixed positioning + Animation
  */
-export const WhatsAppFloat = ({ 
+export const WhatsAppFloat = ({
   message = "Bonjour, je souhaite avoir des informations sur vos services de coaching",
   className = ''
 }) => {
@@ -178,8 +178,8 @@ export const WhatsAppFloat = ({
  * Section réseaux sociaux complète
  * Pattern: Composite + Configuration
  */
-export const SocialMediaSection = ({ 
-  title = "💬 Réseaux Sociaux",
+export const SocialMediaSection = ({
+  title = "Réseaux Sociaux",
   description = "Suivez mes conseils et découvrez les transformations de mes clients",
   platforms = ['facebook', 'tiktok', 'instagram', 'whatsapp'],
   variant = 'default',
@@ -191,7 +191,7 @@ export const SocialMediaSection = ({
       <p className="mb-4 text-gray-300 dark:text-gray-400">
         {description}
       </p>
-      <SocialIcons 
+      <SocialIcons
         platforms={platforms}
         variant={variant}
         showLabels={true}

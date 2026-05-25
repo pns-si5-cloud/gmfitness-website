@@ -8,7 +8,7 @@ const About = () => {
 
   const achievements = [
     {
-      icon: '🏆',
+      icon: '',
       titleKey: 'about.achievements.certifications.title',
       itemsKeys: [
         'about.achievements.certifications.items.0',
@@ -17,7 +17,7 @@ const About = () => {
       ],
     },
     {
-      icon: '🎯',
+      icon: '',
       titleKey: 'about.achievements.specializations.title',
       itemsKeys: [
         'about.achievements.specializations.items.0',
@@ -27,7 +27,7 @@ const About = () => {
       ],
     },
     {
-      icon: '💪',
+      icon: '',
       titleKey: 'about.achievements.philosophy.title',
       itemsKeys: [
         'about.achievements.philosophy.items.0',
@@ -122,7 +122,7 @@ const About = () => {
                     <ul className="space-y-2 list-none p-0 m-0">
                       {achievement.itemsKeys.map((itemKey) => (
                         <li key={itemKey} className="flex gap-2 text-sm text-muted">
-                          <span className="text-accent" aria-hidden="true">✓</span>
+                          <span className="text-accent" aria-hidden="true"></span>
                           {t(itemKey)}
                         </li>
                       ))}

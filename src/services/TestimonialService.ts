@@ -14,11 +14,11 @@ import {
   Timestamp
 } from 'firebase/firestore';
 import { firestore } from '@/config/firebase';
-import { 
-  Testimonial, 
-  TestimonialFilters, 
+import {
+  Testimonial,
+  TestimonialFilters,
   TestimonialStats,
-  CoachingVideo 
+  CoachingVideo
 } from '@/types/testimonials';
 import { ApiResponse, FirestoreResponse } from '@/types/common';
 
@@ -128,7 +128,7 @@ export class TestimonialService {
       }
 
       const querySnapshot = await getDocs(q);
-      
+
       const testimonials: Testimonial[] = querySnapshot.docs.map(doc => {
         const data = doc.data();
         return {
@@ -217,7 +217,7 @@ export class TestimonialService {
   ): Promise<ApiResponse<Testimonial>> {
     try {
       const docRef = doc(firestore, this.testimonialsCollection, id);
-      
+
       const updateData: any = {
         ...updates,
         updatedAt: Timestamp.fromDate(new Date())
@@ -309,7 +309,7 @@ export class TestimonialService {
   async getTestimonialStats(): Promise<ApiResponse<TestimonialStats>> {
     try {
       const result = await this.getTestimonials({}, { limit: 1000, publicOnly: false });
-      
+
       if (!result.success || !result.data) {
         return {
           success: false,
@@ -318,7 +318,7 @@ export class TestimonialService {
       }
 
       const testimonials = result.data;
-      
+
       const stats: TestimonialStats = {
         total: testimonials.length,
         averageRating: testimonials.reduce((sum, t) => sum + t.rating, 0) / testimonials.length || 0,
@@ -337,7 +337,7 @@ export class TestimonialService {
 
       // Répartition par type de service
       testimonials.forEach(testimonial => {
-        stats.byServiceType[testimonial.serviceType] = 
+        stats.byServiceType[testimonial.serviceType] =
           (stats.byServiceType[testimonial.serviceType] || 0) + 1;
       });
 
@@ -420,7 +420,7 @@ export class TestimonialService {
       }
 
       const querySnapshot = await getDocs(q);
-      
+
       const videos: CoachingVideo[] = querySnapshot.docs.map(doc => {
         const data = doc.data();
         return {

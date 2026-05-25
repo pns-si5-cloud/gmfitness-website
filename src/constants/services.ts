@@ -38,7 +38,7 @@ export const SERVICES_DATA: Service[] = [
     id: 'coaching-personnel',
     title: 'Coaching Personnel',
     description: 'Séances individuelles adaptées à vos objectifs et votre niveau. Suivi personnalisé et progression garantie.',
-    icon: '💪',
+    icon: '',
     features: [
       'Programmes sur-mesure',
       'Suivi nutritionnel',
@@ -55,7 +55,7 @@ export const SERVICES_DATA: Service[] = [
     id: 'coaching-collectif',
     title: 'Coaching Collectif',
     description: 'Entraînements en petits groupes pour partager la motivation et réduire les coûts.',
-    icon: '👥',
+    icon: '',
     features: [
       'Groupes de 3-5 personnes',
       'Ambiance conviviale',
@@ -71,7 +71,7 @@ export const SERVICES_DATA: Service[] = [
     id: 'coaching-online',
     title: 'Coaching en Ligne',
     description: 'Programmes d\'entraînement personnalisés à faire chez vous avec suivi vidéo.',
-    icon: '🏠',
+    icon: '',
     features: [
       'Flexibilité horaire',
       'Suivi vidéo',
@@ -86,7 +86,7 @@ export const SERVICES_DATA: Service[] = [
     id: 'coaching-nutrition',
     title: 'Coaching Nutrition',
     description: 'Plans alimentaires personnalisés pour optimiser vos résultats et votre santé.',
-    icon: '🥗',
+    icon: '',
     features: [
       'Bilan nutritionnel',
       'Menus personnalisés',

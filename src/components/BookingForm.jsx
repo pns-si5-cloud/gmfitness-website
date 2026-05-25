@@ -34,7 +34,7 @@ export default function BookingForm() {
           {/* Coaching Individuel – Côte d'Azur */}
           <div className="bg-white dark:bg-gray-800 rounded-xl p-4 shadow-lg border border-gray-200 dark:border-gray-700 hover:shadow-xl transition-all duration-300">
             <div className="text-center">
-              <div className="text-4xl mb-4">🏋️‍♂️</div>
+              <div className="text-4xl mb-4">️‍️</div>
               <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-1">
                 Coaching Individuel
               </h3>
@@ -52,7 +52,7 @@ export default function BookingForm() {
           {/* Coaching Collectif */}
           <div className="bg-white dark:bg-gray-800 rounded-xl p-4 shadow-lg border border-gray-200 dark:border-gray-700 hover:shadow-xl transition-all duration-300">
             <div className="text-center">
-              <div className="text-4xl mb-4">👥</div>
+              <div className="text-4xl mb-4"></div>
               <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-2">
                 Coaching Collectif
               </h3>
@@ -71,7 +71,7 @@ export default function BookingForm() {
           {/* Séance Découverte */}
           <div className="bg-gradient-to-br from-green-50 to-emerald-50 dark:from-green-900/20 dark:to-emerald-900/20 rounded-xl p-4 shadow-lg border-2 border-green-200 dark:border-green-700 hover:shadow-xl transition-all duration-300">
             <div className="text-center">
-              <div className="text-4xl mb-4">🎯</div>
+              <div className="text-4xl mb-4"></div>
               <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-2">
                 Séance Découverte
               </h3>
@@ -98,13 +98,13 @@ export default function BookingForm() {
         >
           <div className="bg-gradient-to-r from-azure-500 to-ocean-500 p-4 text-white">
             <h3 className="text-xl font-bold mb-1">
-              📅 Planifiez votre séance
+               Planifiez votre séance
             </h3>
             <p className="text-azure-100 text-sm">
               Sélectionnez vos préférences et trouvez le créneau parfait
             </p>
           </div>
-          
+
           {/* Fillout booking form - No padding for full width */}
           <div className="relative">
             <iframe
@@ -114,7 +114,7 @@ export default function BookingForm() {
               title="Réservation de séance avec Gilson Mendes - Coach Sportif Côte d'Azur"
               allowFullScreen
               loading="lazy"
-              style={{ 
+              style={{
                 minHeight: '1300px',
                 overflow: 'hidden'
               }}
@@ -132,7 +132,7 @@ export default function BookingForm() {
         >
           <div className="text-center mb-8">
             <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">
-              Questions fréquentes ? Contactez-moi en 1 clic ! 💬
+              Questions fréquentes ? Contactez-moi en 1 clic !
             </h3>
             <p className="text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
               Cliquez sur votre question pour m'envoyer un message pré-rédigé via WhatsApp ou Email
@@ -151,7 +151,7 @@ export default function BookingForm() {
               viewport={{ once: true }}
             >
               <div className="flex items-start space-x-3 mb-4">
-                <span className="text-2xl">💰</span>
+                <span className="text-2xl"></span>
                 <div>
                   <h4 className="font-semibold text-gray-900 dark:text-white">
                     Quels sont vos tarifs ?
@@ -168,19 +168,19 @@ export default function BookingForm() {
                   rel="noopener noreferrer"
                   className="flex items-center px-3 py-2 bg-green-500 hover:bg-green-600 text-white rounded-lg text-xs font-medium transition-colors"
                 >
-                  📱 WhatsApp
+                   WhatsApp
                 </a>
                 <a
                   href="mailto:gilson.mendes@gmail.com?subject=Demande de tarifs&body=Bonjour Gilson,%0D%0A%0D%0AJ'aimerais connaître vos tarifs pour les séances de coaching individuel.%0D%0A%0D%0AAvez-vous des forfaits avantageux ?%0D%0A%0D%0AMerci !%0D%0A"
                   className="flex items-center px-3 py-2 bg-blue-500 hover:bg-blue-600 text-white rounded-lg text-xs font-medium transition-colors"
                 >
-                  ✉️ Email
+                  ️ Email
                 </a>
                 <a
                   href="tel:+33617043599"
                   className="flex items-center px-3 py-2 bg-azure-500 hover:bg-azure-600 text-white rounded-lg text-xs font-medium transition-colors"
                 >
-                  📞 Appeler
+                   Appeler
                 </a>
               </div>
             </motion.div>
@@ -195,7 +195,7 @@ export default function BookingForm() {
               viewport={{ once: true }}
             >
               <div className="flex items-start space-x-3 mb-4">
-                <span className="text-2xl">📅</span>
+                <span className="text-2xl"></span>
                 <div>
                   <h4 className="font-semibold text-gray-900 dark:text-white">
                     Quelles sont vos disponibilités ?
@@ -212,19 +212,19 @@ export default function BookingForm() {
                   rel="noopener noreferrer"
                   className="flex items-center px-3 py-2 bg-green-500 hover:bg-green-600 text-white rounded-lg text-xs font-medium transition-colors"
                 >
-                  📱 WhatsApp
+                   WhatsApp
                 </a>
                 <a
                   href="mailto:gilson.mendes@gmail.com?subject=Demande de disponibilités&body=Bonjour Gilson,%0D%0A%0D%0AJ'aimerais connaître vos créneaux disponibles pour des séances de coaching.%0D%0A%0D%0AJe suis plutôt libre le matin/midi/soir.%0D%0A%0D%0AMerci !%0D%0A"
                   className="flex items-center px-3 py-2 bg-blue-500 hover:bg-blue-600 text-white rounded-lg text-xs font-medium transition-colors"
                 >
-                  ✉️ Email
+                  ️ Email
                 </a>
                 <a
                   href="tel:+33617043599"
                   className="flex items-center px-3 py-2 bg-azure-500 hover:bg-azure-600 text-white rounded-lg text-xs font-medium transition-colors"
                 >
-                  📞 Appeler
+                   Appeler
                 </a>
               </div>
             </motion.div>
@@ -239,7 +239,7 @@ export default function BookingForm() {
               viewport={{ once: true }}
             >
               <div className="flex items-start space-x-3 mb-4">
-                <span className="text-2xl">🏠</span>
+                <span className="text-2xl"></span>
                 <div>
                   <h4 className="font-semibold text-gray-900 dark:text-white">
                     Séances à domicile possibles ?
@@ -256,19 +256,19 @@ export default function BookingForm() {
                   rel="noopener noreferrer"
                   className="flex items-center px-3 py-2 bg-green-500 hover:bg-green-600 text-white rounded-lg text-xs font-medium transition-colors"
                 >
-                  📱 WhatsApp
+                   WhatsApp
                 </a>
                 <a
                   href="mailto:gilson.mendes@gmail.com?subject=Séances à domicile&body=Bonjour Gilson,%0D%0A%0D%0AJe souhaiterais des séances de coaching à mon domicile.%0D%0A%0D%0AVous déplacez-vous dans ma zone ? Je suis à [votre ville].%0D%0A%0D%0AMerci !%0D%0A"
                   className="flex items-center px-3 py-2 bg-blue-500 hover:bg-blue-600 text-white rounded-lg text-xs font-medium transition-colors"
                 >
-                  ✉️ Email
+                  ️ Email
                 </a>
                 <a
                   href="tel:+33617043599"
                   className="flex items-center px-3 py-2 bg-azure-500 hover:bg-azure-600 text-white rounded-lg text-xs font-medium transition-colors"
                 >
-                  📞 Appeler
+                   Appeler
                 </a>
               </div>
             </motion.div>
@@ -283,7 +283,7 @@ export default function BookingForm() {
               viewport={{ once: true }}
             >
               <div className="flex items-start space-x-3 mb-4">
-                <span className="text-2xl">📋</span>
+                <span className="text-2xl"></span>
                 <div>
                   <h4 className="font-semibold text-gray-900 dark:text-white">
                     Programme personnalisé ?
@@ -300,19 +300,19 @@ export default function BookingForm() {
                   rel="noopener noreferrer"
                   className="flex items-center px-3 py-2 bg-green-500 hover:bg-green-600 text-white rounded-lg text-xs font-medium transition-colors"
                 >
-                  📱 WhatsApp
+                   WhatsApp
                 </a>
                 <a
                   href="mailto:gilson.mendes@gmail.com?subject=Demande de programme personnalisé&body=Bonjour Gilson,%0D%0A%0D%0AJe souhaiterais obtenir plus d'informations sur vos programmes personnalisés de coaching.%0D%0A%0D%0AMes objectifs : [perte de poids / prise de muscle / remise en forme / autre]%0D%0AMon niveau actuel : [débutant / intermédiaire / confirmé]%0D%0AMa disponibilité : [nombre de séances par semaine souhaitées]%0D%0A%0D%0APourriez-vous me proposer un programme adapté ?%0D%0A%0D%0AMerci !%0D%0A"
                   className="flex items-center px-3 py-2 bg-blue-500 hover:bg-blue-600 text-white rounded-lg text-xs font-medium transition-colors"
                 >
-                  ✉️ Email
+                  ️ Email
                 </a>
                 <a
                   href="tel:+33617043599"
                   className="flex items-center px-3 py-2 bg-azure-500 hover:bg-azure-600 text-white rounded-lg text-xs font-medium transition-colors"
                 >
-                  📞 Appeler
+                   Appeler
                 </a>
               </div>
             </motion.div>
@@ -327,7 +327,7 @@ export default function BookingForm() {
               viewport={{ once: true }}
             >
               <div className="flex items-start space-x-3 mb-4">
-                <span className="text-2xl">🎁</span>
+                <span className="text-2xl"></span>
                 <div>
                   <h4 className="font-semibold text-gray-900 dark:text-white">
                     Comment marche la séance gratuite ?
@@ -339,24 +339,24 @@ export default function BookingForm() {
               </div>
               <div className="flex flex-wrap gap-2">
                 <a
-                  href="https://wa.me/33617043599?text=Bonjour ! Je suis intéressé(e) par votre séance découverte GRATUITE. Comment ça se passe concrètement ? Quand pourrait-on faire ça ? 😊"
+                  href="https://wa.me/33617043599?text=Bonjour ! Je suis intéressé(e) par votre séance découverte GRATUITE. Comment ça se passe concrètement ? Quand pourrait-on faire ça ? "
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center px-3 py-2 bg-green-500 hover:bg-green-600 text-white rounded-lg text-xs font-medium transition-colors"
                 >
-                  📱 WhatsApp
+                   WhatsApp
                 </a>
                 <a
-                  href="mailto:gilson.mendes@gmail.com?subject=Séance découverte gratuite&body=Bonjour Gilson,%0D%0A%0D%0AJe suis intéressé(e) par votre séance découverte GRATUITE.%0D%0A%0D%0AComment ça se passe concrètement ? Quand pourrait-on faire ça ?%0D%0A%0D%0AMerci ! 😊%0D%0A"
+                  href="mailto:gilson.mendes@gmail.com?subject=Séance découverte gratuite&body=Bonjour Gilson,%0D%0A%0D%0AJe suis intéressé(e) par votre séance découverte GRATUITE.%0D%0A%0D%0AComment ça se passe concrètement ? Quand pourrait-on faire ça ?%0D%0A%0D%0AMerci ! %0D%0A"
                   className="flex items-center px-3 py-2 bg-blue-500 hover:bg-blue-600 text-white rounded-lg text-xs font-medium transition-colors"
                 >
-                  ✉️ Email
+                  ️ Email
                 </a>
                 <a
                   href="tel:+33617043599"
                   className="flex items-center px-3 py-2 bg-azure-500 hover:bg-azure-600 text-white rounded-lg text-xs font-medium transition-colors"
                 >
-                  📞 Appeler
+                   Appeler
                 </a>
               </div>
             </motion.div>
@@ -371,7 +371,7 @@ export default function BookingForm() {
               viewport={{ once: true }}
             >
               <div className="flex items-start space-x-3 mb-4">
-                <span className="text-2xl">🏋️</span>
+                <span className="text-2xl">️</span>
                 <div>
                   <h4 className="font-semibold text-gray-900 dark:text-white">
                     Équipements fournis ?
@@ -388,19 +388,19 @@ export default function BookingForm() {
                   rel="noopener noreferrer"
                   className="flex items-center px-3 py-2 bg-green-500 hover:bg-green-600 text-white rounded-lg text-xs font-medium transition-colors"
                 >
-                  📱 WhatsApp
+                   WhatsApp
                 </a>
                 <a
                   href="mailto:gilson.mendes@gmail.com?subject=Question sur les équipements&body=Bonjour Gilson,%0D%0A%0D%0AJ'ai une question concernant les équipements pour les séances de coaching :%0D%0A%0D%0A- Fournissez-vous tout le matériel nécessaire ?%0D%0A- Que dois-je prévoir de mon côté ?%0D%0A- Pour les séances à domicile, amenez-vous tout ?%0D%0A%0D%0AMerci pour ces précisions !%0D%0A"
                   className="flex items-center px-3 py-2 bg-blue-500 hover:bg-blue-600 text-white rounded-lg text-xs font-medium transition-colors"
                 >
-                  ✉️ Email
+                  ️ Email
                 </a>
                 <a
                   href="tel:+33617043599"
                   className="flex items-center px-3 py-2 bg-azure-500 hover:bg-azure-600 text-white rounded-lg text-xs font-medium transition-colors"
                 >
-                  📞 Appeler
+                   Appeler
                 </a>
               </div>
             </motion.div>
@@ -425,21 +425,21 @@ export default function BookingForm() {
               rel="noopener noreferrer"
               className="inline-flex items-center px-6 py-3 bg-green-500 hover:bg-green-600 text-white rounded-lg font-medium transition-all duration-300 transform hover:scale-105"
             >
-              <span className="mr-2">📱</span>
+              <span className="mr-2"></span>
               WhatsApp
             </a>
             <a
               href="tel:+33617043599"
               className="inline-flex items-center px-6 py-3 bg-azure-500 hover:bg-azure-600 text-white rounded-lg font-medium transition-all duration-300 transform hover:scale-105"
             >
-              <span className="mr-2">📞</span>
+              <span className="mr-2"></span>
               06 17 04 35 99
             </a>
             <a
               href="mailto:gilson.mendes@gmail.com"
               className="inline-flex items-center px-6 py-3 bg-gray-600 hover:bg-gray-700 text-white rounded-lg font-medium transition-all duration-300 transform hover:scale-105"
             >
-              <span className="mr-2">✉️</span>
+              <span className="mr-2">️</span>
               Email
             </a>
           </div>

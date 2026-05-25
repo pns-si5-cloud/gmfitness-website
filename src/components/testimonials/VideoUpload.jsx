@@ -25,19 +25,19 @@ export const VideoUpload = memo(({
     {
       id: 'firebase',
       name: 'Firebase Storage',
-      icon: '🔥',
+      icon: '',
       description: t('videoUpload.platforms.firebase', 'Stockage sécurisé et rapide')
     },
     {
       id: 'youtube',
       name: 'YouTube',
-      icon: '📺',
+      icon: '',
       description: t('videoUpload.platforms.youtube', 'Hébergement gratuit et optimisé')
     },
     {
       id: 'vimeo',
       name: 'Vimeo',
-      icon: '🎬',
+      icon: '',
       description: t('videoUpload.platforms.vimeo', 'Qualité premium et sans publicité')
     }
   ];
@@ -62,7 +62,7 @@ export const VideoUpload = memo(({
     if (!validateFile(file)) return;
 
     setSelectedFile(file);
-    
+
     // Créer une preview
     const url = URL.createObjectURL(file);
     setPreviewUrl(url);
@@ -163,7 +163,7 @@ export const VideoUpload = memo(({
       >
         {!selectedFile ? (
           <>
-            <div className="text-4xl mb-4">🎥</div>
+            <div className="text-4xl mb-4"></div>
             <div className="text-lg font-medium text-gray-900 dark:text-white mb-2">
               {t('videoUpload.dropzone.title', 'Glissez votre vidéo ici')}
             </div>
@@ -252,7 +252,7 @@ export const VideoUpload = memo(({
       {/* Conseils d'optimisation */}
       <div className="bg-blue-50 dark:bg-blue-900/20 rounded-lg p-4 border border-blue-200 dark:border-blue-800">
         <div className="flex items-start space-x-3">
-          <span className="text-blue-500 text-xl">💡</span>
+          <span className="text-blue-500 text-xl"></span>
           <div>
             <h4 className="font-medium text-blue-900 dark:text-blue-300 mb-2">
               {t('videoUpload.tips.title', 'Conseils pour une vidéo optimale')}

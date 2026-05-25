@@ -87,7 +87,7 @@ export const BeforeAfterSlider = memo(({
       </div>
 
       {/* Image "Avant" (premier plan avec masque) */}
-      <div 
+      <div
         className="absolute inset-0 overflow-hidden"
         style={{ clipPath: `inset(0 ${100 - sliderPosition}% 0 0)` }}
       >
@@ -119,7 +119,7 @@ export const BeforeAfterSlider = memo(({
 
       {/* Instructions */}
       <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2 bg-black/70 text-white px-3 py-1 rounded-full text-sm">
-        {t('testimonials.beforeAfter.instruction', '👆 Glissez pour comparer')}
+        {t('testimonials.beforeAfter.instruction', ' Glissez pour comparer')}
       </div>
 
       {/* Informations optionnelles */}

@@ -5,7 +5,7 @@ import { MotionVariants, AnimationDirection } from '@/types/common';
  * Pattern: Factory Pattern + Configuration Object
  */
 export class AnimationFactory {
-  
+
   /**
    * Crée une animation de fade in
    */
@@ -132,13 +132,13 @@ export const commonVariants = {
   // Page transitions
   pageTransition: {
     hidden: { opacity: 0, y: 20 },
-    visible: { 
-      opacity: 1, 
+    visible: {
+      opacity: 1,
       y: 0,
       transition: { duration: 0.6, ease: "easeOut" }
     },
-    exit: { 
-      opacity: 0, 
+    exit: {
+      opacity: 0,
       y: -20,
       transition: { duration: 0.3 }
     }
@@ -168,15 +168,15 @@ export const commonVariants = {
 
   // Animation de modal
   modal: {
-    hidden: { 
-      opacity: 0, 
+    hidden: {
+      opacity: 0,
       scale: 0.8,
       transition: { duration: 0.2 }
     },
-    visible: { 
-      opacity: 1, 
+    visible: {
+      opacity: 1,
       scale: 1,
-      transition: { 
+      transition: {
         duration: 0.3,
         type: "spring",
         stiffness: 300,
@@ -187,16 +187,16 @@ export const commonVariants = {
 
   // Animation de notification
   notification: {
-    hidden: { 
-      opacity: 0, 
+    hidden: {
+      opacity: 0,
       x: 100,
       scale: 0.8
     },
-    visible: { 
-      opacity: 1, 
+    visible: {
+      opacity: 1,
       x: 0,
       scale: 1,
-      transition: { 
+      transition: {
         duration: 0.4,
         type: "spring",
         stiffness: 300

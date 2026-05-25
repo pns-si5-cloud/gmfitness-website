@@ -22,7 +22,7 @@ export const VideoPlayer = memo(({
   const [duration, setDuration] = useState(0);
   const [volume, setVolume] = useState(1);
   const [isFullscreen, setIsFullscreen] = useState(false);
-  
+
   const videoRef = useRef(null);
   const containerRef = useRef(null);
   const iframeRef = useRef(null);
@@ -99,7 +99,7 @@ export const VideoPlayer = memo(({
   // Auto-hide controls
   useEffect(() => {
     let timeout;
-    
+
     const resetTimeout = () => {
       clearTimeout(timeout);
       setShowControls(true);
@@ -162,7 +162,7 @@ export const VideoPlayer = memo(({
               whileHover={{ scale: 1.1 }}
               whileTap={{ scale: 0.9 }}
             >
-              ▶️
+              ️
             </motion.button>
           </motion.div>
         )}
@@ -193,9 +193,9 @@ export const VideoPlayer = memo(({
                   onClick={togglePlayPause}
                   className="w-8 h-8 flex items-center justify-center rounded hover:bg-white/20 transition-colors"
                 >
-                  {isPlaying ? '⏸️' : '▶️'}
+                  {isPlaying ? '️' : '️'}
                 </button>
-                
+
                 <div className="text-sm">
                   {formatDuration(Math.floor(currentTime))} / {formatDuration(Math.floor(duration))}
                 </div>
@@ -203,7 +203,7 @@ export const VideoPlayer = memo(({
 
               <div className="flex items-center space-x-4">
                 <div className="flex items-center space-x-2">
-                  <span className="text-sm">🔊</span>
+                  <span className="text-sm"></span>
                   <input
                     type="range"
                     min="0"
@@ -220,12 +220,12 @@ export const VideoPlayer = memo(({
                     className="w-16"
                   />
                 </div>
-                
+
                 <button
                   onClick={toggleFullscreen}
                   className="w-8 h-8 flex items-center justify-center rounded hover:bg-white/20 transition-colors"
                 >
-                  {isFullscreen ? '🗗' : '⛶'}
+                  {isFullscreen ? '' : ''}
                 </button>
               </div>
             </div>
@@ -245,7 +245,7 @@ export const VideoPlayer = memo(({
   // Rendu pour YouTube
   if (video.platform === 'youtube' || video.url.includes('youtube.com') || video.url.includes('youtu.be')) {
     const videoId = video.url.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/)([^&\n?#]+)/)?.[1];
-    
+
     return (
       <motion.div
         className={`relative aspect-video rounded-lg overflow-hidden ${className}`}
@@ -269,7 +269,7 @@ export const VideoPlayer = memo(({
   // Rendu pour Vimeo
   if (video.platform === 'vimeo' || video.url.includes('vimeo.com')) {
     const videoId = video.url.match(/vimeo\.com\/(\d+)/)?.[1];
-    
+
     return (
       <motion.div
         className={`relative aspect-video rounded-lg overflow-hidden ${className}`}

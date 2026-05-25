@@ -12,19 +12,19 @@ const Contact = () => {
     service: '',
     message: ''
   });
-  
+
   const [status, setStatus] = useState('idle'); // idle, submitting, success, error
   const [errors, setErrors] = useState({});
   const [selectedObjectives, setSelectedObjectives] = useState([]);
 
   const handleChange = (e) => {
     if (!e?.target) return;
-    
+
     setFormData(prev => ({
       ...prev,
       [e.target.name]: e.target.value
     }));
-    
+
     if (errors[e.target.name]) {
       setErrors(prev => ({
         ...prev,
@@ -35,53 +35,53 @@ const Contact = () => {
 
   const validateForm = () => {
     const newErrors = {};
-    
+
     if (!formData.name || !formData.name.trim()) {
       newErrors.name = 'Ce champ est requis';
     }
-    
+
     if (!formData.email || !formData.email.trim()) {
       newErrors.email = 'Ce champ est requis';
     } else if (!/\S+@\S+\.\S+/.test(formData.email)) {
       newErrors.email = 'Email invalide';
     }
-    
+
     if (!formData.phone || !formData.phone.trim()) {
       newErrors.phone = 'Ce champ est requis';
     }
-    
+
     if (!formData.service) {
       newErrors.service = 'Ce champ est requis';
     }
-    
+
     if (!formData.message || !formData.message.trim()) {
       newErrors.message = 'Ce champ est requis';
     }
-    
+
     setErrors(newErrors);
     return Object.keys(newErrors).length === 0;
   };
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    
+
     if (!validateForm()) {
       return;
     }
 
     setStatus('submitting');
-    
+
     try {
-      console.log('📧 Envoi réel EmailJS avec:', formData);
-      
+      console.log(' Envoi réel EmailJS avec:', formData);
+
       // VRAI ENVOI EMAILJS - Plus de simulation !
       const emailService = EmailService.getInstance();
       const result = await emailService.sendContactEmail(formData);
-      
+
       if (result.success) {
-        console.log('✅ Emails envoyés avec succès:', result);
+        console.log(' Emails envoyés avec succès:', result);
         setStatus('success');
-        
+
         // Reset form after success
         setTimeout(() => {
           setFormData({
@@ -95,18 +95,18 @@ const Contact = () => {
           setStatus('idle');
         }, 3000);
       } else {
-        console.error('❌ Erreur EmailJS:', result.error);
+        console.error(' Erreur EmailJS:', result.error);
         setStatus('error');
-        
+
         setTimeout(() => {
           setStatus('idle');
         }, 3000);
       }
-      
+
     } catch (error) {
-      console.error('❌ Erreur complète:', error);
+      console.error(' Erreur complète:', error);
       setStatus('error');
-      
+
       setTimeout(() => {
         setStatus('idle');
       }, 3000);
@@ -116,43 +116,43 @@ const Contact = () => {
   const services = [
     'Coaching Individuel',
     'Coaching Collectif',
-    'Programmes en Ligne', 
+    'Programmes en Ligne',
     'Interventions Entreprises'
   ];
 
   const commonObjectives = [
-    "💪 Prendre du muscle",
-    "⚖️ Perdre du poids", 
-    "🏃‍♀️ Améliorer ma condition physique",
-    "🩹 Reprendre après une blessure",
-    "👰 Préparer un événement (mariage, vacances...)",
-    "😌 Réduire le stress",
-    "🧘‍♀️ Améliorer ma posture",
-    "🔄 Reprendre le sport après une pause",
-    "💯 Gagner en confiance en soi",
-    "🏋️‍♀️ Améliorer ma force",
-    "🎯 Perdre du ventre",
-    "✨ Tonifier mon corps",
-    "🫁 Améliorer mon endurance",
-    "🥗 Corriger mes habitudes alimentaires",
-    "📅 Me motiver à faire du sport régulièrement",
-    "🏆 Atteindre mes objectifs rapidement"
+    "Prendre du muscle",
+    "️ Perdre du poids",
+    "‍️ Améliorer ma condition physique",
+    "Reprendre après une blessure",
+    "Préparer un événement (mariage, vacances...)",
+    "Réduire le stress",
+    "‍️ Améliorer ma posture",
+    "Reprendre le sport après une pause",
+    "Gagner en confiance en soi",
+    "️‍️ Améliorer ma force",
+    "Perdre du ventre",
+    "Tonifier mon corps",
+    "Améliorer mon endurance",
+    "Corriger mes habitudes alimentaires",
+    "Me motiver à faire du sport régulièrement",
+    "Atteindre mes objectifs rapidement"
   ];
 
   const handleObjectiveToggle = (objective) => {
     const newObjectives = selectedObjectives.includes(objective)
       ? selectedObjectives.filter(obj => obj !== objective)
       : [...selectedObjectives, objective];
-    
+
     setSelectedObjectives(newObjectives);
-    
+
     // Met à jour automatiquement le message avec les objectifs sélectionnés
-    const objectiveText = newObjectives.length > 0 
+    const objectiveText = newObjectives.length > 0
       ? `Mes objectifs : ${newObjectives.join(', ')}\n\n`
       : '';
-    
+
     const currentMessage = (formData.message || '').replace(/^Mes objectifs : .*?\n\n/, '');
-    
+
     setFormData(prev => ({
       ...prev,
       message: objectiveText + currentMessage
@@ -161,8 +161,8 @@ const Contact = () => {
 
   const contactInfo = [
     {
-      icon: "📍",
-      title: "Localisation", 
+      icon: "",
+      title: "Localisation",
       content: [
         "Côte d'Azur",
         "Déplacements possibles",
@@ -170,7 +170,7 @@ const Contact = () => {
       ]
     },
     {
-      icon: "📞",
+      icon: "",
       title: "Téléphone",
       content: [
         "06 17 04 35 99",
@@ -179,7 +179,7 @@ const Contact = () => {
       ]
     },
     {
-      icon: "📱",
+      icon: "",
       title: "Instagram",
       content: [
         "@gilsonmendes_coach",
@@ -188,7 +188,7 @@ const Contact = () => {
       ]
     },
     {
-      icon: "⏰",
+      icon: "",
       title: "Horaires",
       content: [
         "Sur rendez-vous",
@@ -223,7 +223,7 @@ const Contact = () => {
             <h3 className="text-xl lg:text-2xl font-bold text-gray-900 dark:text-white mb-4 lg:mb-6">
               Séance Découverte Gratuite
             </h3>
-            
+
             <form onSubmit={handleSubmit} className="space-y-4 lg:space-y-6">
               <div>
                 <label htmlFor="name" className="form-label">
@@ -236,8 +236,8 @@ const Contact = () => {
                   value={formData.name}
                   onChange={handleChange}
                   className={`w-full px-4 py-3 rounded-lg border ${
-                    errors.name 
-                      ? 'border-red-500 dark:border-red-400' 
+                    errors.name
+                      ? 'border-red-500 dark:border-red-400'
                       : 'border-gray-300 dark:border-gray-600'
                   } bg-white dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:ring-2 focus:ring-primary-500 focus:border-primary-500 transition-colors`}
                   placeholder="Votre nom complet"
@@ -256,8 +256,8 @@ const Contact = () => {
                   value={formData.phone}
                   onChange={handleChange}
                   className={`w-full px-4 py-3 rounded-lg border ${
-                    errors.phone 
-                      ? 'border-red-500 dark:border-red-400' 
+                    errors.phone
+                      ? 'border-red-500 dark:border-red-400'
                       : 'border-gray-300 dark:border-gray-600'
                   } bg-white dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:ring-2 focus:ring-primary-500 focus:border-primary-500 transition-colors`}
                   placeholder="06 12 34 56 78"
@@ -276,8 +276,8 @@ const Contact = () => {
                   value={formData.email}
                   onChange={handleChange}
                   className={`w-full px-4 py-3 rounded-lg border ${
-                    errors.email 
-                      ? 'border-red-500 dark:border-red-400' 
+                    errors.email
+                      ? 'border-red-500 dark:border-red-400'
                       : 'border-gray-300 dark:border-gray-600'
                   } bg-white dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:ring-2 focus:ring-primary-500 focus:border-primary-500 transition-colors`}
                   placeholder="votre@email.com"
@@ -295,8 +295,8 @@ const Contact = () => {
                   value={formData.service}
                   onChange={handleChange}
                   className={`w-full px-4 py-3 rounded-lg border ${
-                    errors.service 
-                      ? 'border-red-500 dark:border-red-400' 
+                    errors.service
+                      ? 'border-red-500 dark:border-red-400'
                       : 'border-gray-300 dark:border-gray-600'
                   } bg-white dark:bg-gray-800 text-gray-900 dark:text-white focus:ring-2 focus:ring-primary-500 focus:border-primary-500 transition-colors`}
                 >
@@ -314,11 +314,11 @@ const Contact = () => {
                 <label htmlFor="message" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
                   Message *
                 </label>
-                
+
                 {/* Suggestions d'objectifs */}
                 <div className="mb-4 p-4 bg-blue-50 dark:bg-blue-900/20 rounded-lg border border-blue-200 dark:border-blue-800">
                   <p className="text-sm font-medium text-blue-800 dark:text-blue-300 mb-3">
-                    💡 Sélectionnez vos objectifs (cliquez pour ajouter) :
+                     Sélectionnez vos objectifs (cliquez pour ajouter) :
                   </p>
                   <div className="flex flex-wrap gap-2">
                     {commonObjectives.map((objective, index) => (
@@ -338,7 +338,7 @@ const Contact = () => {
                   </div>
                   {selectedObjectives.length > 0 && (
                     <p className="text-xs text-blue-600 dark:text-blue-400 mt-2">
-                      ✅ {selectedObjectives.length} objectif{selectedObjectives.length > 1 ? 's' : ''} sélectionné{selectedObjectives.length > 1 ? 's' : ''}
+                       {selectedObjectives.length} objectif{selectedObjectives.length > 1 ? 's' : ''} sélectionné{selectedObjectives.length > 1 ? 's' : ''}
                     </p>
                   )}
                 </div>
@@ -350,17 +350,17 @@ const Contact = () => {
                   value={formData.message}
                   onChange={handleChange}
                   className={`w-full px-4 py-3 rounded-lg border ${
-                    errors.message 
-                      ? 'border-red-500 dark:border-red-400' 
+                    errors.message
+                      ? 'border-red-500 dark:border-red-400'
                       : 'border-gray-300 dark:border-gray-600'
                   } bg-white dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:ring-2 focus:ring-primary-500 focus:border-primary-500 transition-colors resize-none`}
                   placeholder="Ajoutez des détails : votre niveau actuel, vos disponibilités, contraintes particulières, expériences passées..."
                 />
-                
+
                 <div className="mt-2 text-xs text-gray-500 dark:text-gray-400">
-                  💬 Plus vous êtes précis, plus je pourrai vous proposer un programme adapté !
+                   Plus vous êtes précis, plus je pourrai vous proposer un programme adapté !
                 </div>
-                
+
                 {errors.message && <p className="mt-1 text-sm text-red-600 dark:text-red-400">{errors.message}</p>}
               </div>
 
@@ -379,10 +379,10 @@ const Contact = () => {
                 whileHover={status === 'idle' ? { scale: 1.02 } : {}}
                 whileTap={status === 'idle' ? { scale: 0.98 } : {}}
               >
-                {status === 'submitting' && '⏳ Envoi en cours...'}
-                {status === 'success' && '✅ Message envoyé !'}
-                {status === 'error' && '❌ Erreur - Réessayer'}
-                {status === 'idle' && '🚀 Réserver ma séance gratuite'}
+                {status === 'submitting' && ' Envoi en cours...'}
+                {status === 'success' && ' Message envoyé !'}
+                {status === 'error' && ' Erreur - Réessayer'}
+                {status === 'idle' && ' Réserver ma séance gratuite'}
               </motion.button>
             </form>
           </motion.div>
@@ -421,12 +421,12 @@ const Contact = () => {
             </div>
 
             <div className="bg-white dark:bg-gray-700 rounded-2xl p-6 border border-gray-200 dark:border-gray-600">
-              <h4 className="font-bold text-gray-900 dark:text-white mb-4">🎁 Offre Spéciale</h4>
+              <h4 className="font-bold text-gray-900 dark:text-white mb-4"> Offre Spéciale</h4>
               <p className="text-gray-700 dark:text-gray-300 mb-4">
                 Première séance d'évaluation 100% gratuite pour tous les nouveaux clients. Aucun engagement, découvrez ma méthode sans risque !
               </p>
               <div className="text-sm text-gray-600 dark:text-gray-400">
-                ⭐ Bilan complet • 📋 Plan personnalisé • 🥗 Conseils nutrition
+                ⭐ Bilan complet • Plan personnalisé • Conseils nutrition
               </div>
             </div>
 
@@ -460,12 +460,12 @@ const Contact = () => {
               Découvrez les différents lieux où nous pouvons nous entraîner ensemble. Je me déplace également à votre domicile dans toute la Côte d'Azur.
             </p>
           </div>
-          
+
           <Map height="500px" className="mx-auto max-w-6xl" />
-          
+
           <div className="mt-6 text-center">
             <p className="text-sm text-gray-500 dark:text-gray-400">
-              📍 Déplacements possibles dans toute la Côte d'Azur
+               Déplacements possibles dans toute la Côte d'Azur
             </p>
           </div>
         </motion.div>

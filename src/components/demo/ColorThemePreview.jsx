@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 const COLOR_THEMES = [
   {
     id: 'current-red',
-    name: '🔴 Rouge Actuel',
+    name: ' Rouge Actuel',
     description: 'Palette rouge énergique actuelle',
     psychology: 'Passion, force, action immédiate',
     primary: {
@@ -25,7 +25,7 @@ const COLOR_THEMES = [
   },
   {
     id: 'blue-ocean',
-    name: '🌊 Bleu Océan (Recommandé)',
+    name: ' Bleu Océan (Recommandé)',
     description: 'Bleu professionnel avec touches oranges',
     psychology: 'Confiance, professionnalisme, sérénité',
     primary: {
@@ -47,7 +47,7 @@ const COLOR_THEMES = [
   },
   {
     id: 'emerald-health',
-    name: '💚 Vert Émeraude',
+    name: ' Vert Émeraude',
     description: 'Vert santé et bien-être',
     psychology: 'Santé, nature, croissance, équilibre',
     primary: {
@@ -69,7 +69,7 @@ const COLOR_THEMES = [
   },
   {
     id: 'orange-energy',
-    name: '🧡 Orange Dynamique',
+    name: ' Orange Dynamique',
     description: 'Orange énergique et motivant',
     psychology: 'Énergie, motivation, chaleur humaine',
     primary: {
@@ -91,7 +91,7 @@ const COLOR_THEMES = [
   },
   {
     id: 'purple-premium',
-    name: '💜 Violet Premium',
+    name: ' Violet Premium',
     description: 'Violet innovant et haut de gamme',
     psychology: 'Innovation, luxe, transformation',
     primary: {
@@ -137,7 +137,7 @@ const ColorThemePreview = memo(() => {
     <div className="max-w-6xl mx-auto p-6 space-y-8">
       <div className="text-center">
         <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-4">
-          🎨 Comparateur de Thèmes Couleurs
+           Comparateur de Thèmes Couleurs
         </h2>
         <p className="text-gray-600 dark:text-gray-400">
           Quelle palette correspond le mieux à votre image de coach sportif ?
@@ -161,7 +161,7 @@ const ColorThemePreview = memo(() => {
             whileTap={{ scale: 0.98 }}
           >
             <div className="flex items-center space-x-3 mb-3">
-              <div 
+              <div
                 className="w-8 h-8 rounded-full border-2 border-white shadow-sm"
                 style={{ backgroundColor: theme.primary[600] }}
               />
@@ -169,11 +169,11 @@ const ColorThemePreview = memo(() => {
                 {theme.name}
               </h3>
             </div>
-            
+
             <p className="text-sm text-gray-600 dark:text-gray-400 mb-2">
               {theme.description}
             </p>
-            
+
             <div className="flex space-x-1">
               {[50, 100, 200, 300, 400, 500, 600, 700, 800, 900].map((weight) => (
                 <div
@@ -201,18 +201,18 @@ const ColorThemePreview = memo(() => {
             <h3 className="font-semibold text-gray-900 dark:text-white mb-4">
               Preview: {selectedTheme.name}
             </h3>
-            
+
             {/* Buttons preview */}
             <div className="flex flex-wrap gap-3 mb-4">
-              <button 
+              <button
                 className="px-4 py-2 rounded-lg font-semibold text-white shadow-sm hover:shadow-md transition-all"
                 style={{ backgroundColor: selectedTheme.primary[600] }}
               >
                 Réserver une séance
               </button>
-              <button 
+              <button
                 className="px-4 py-2 rounded-lg font-semibold border-2 transition-all"
-                style={{ 
+                style={{
                   borderColor: selectedTheme.primary[600],
                   color: selectedTheme.primary[600]
                 }}
@@ -220,7 +220,7 @@ const ColorThemePreview = memo(() => {
                 En savoir plus
               </button>
               {selectedTheme.accent && (
-                <button 
+                <button
                   className="px-4 py-2 rounded-lg font-semibold text-white transition-all"
                   style={{ backgroundColor: selectedTheme.accent }}
                 >
@@ -230,7 +230,7 @@ const ColorThemePreview = memo(() => {
             </div>
 
             {/* Card preview */}
-            <div 
+            <div
               className="bg-white dark:bg-gray-800 rounded-lg p-4 border-l-4"
               style={{ borderLeftColor: selectedTheme.primary[600] }}
             >
@@ -250,24 +250,24 @@ const ColorThemePreview = memo(() => {
           <div className="grid md:grid-cols-2 gap-6">
             <div>
               <h4 className="font-semibold text-gray-900 dark:text-white mb-3">
-                🧠 Psychologie des Couleurs
+                 Psychologie des Couleurs
               </h4>
               <p className="text-gray-600 dark:text-gray-400 mb-4">
                 {selectedTheme.psychology}
               </p>
-              
+
               <div className="space-y-3">
                 <div>
-                  <h5 className="font-medium text-green-700 dark:text-green-400">✅ Avantages</h5>
+                  <h5 className="font-medium text-green-700 dark:text-green-400"> Avantages</h5>
                   <ul className="text-sm text-gray-600 dark:text-gray-400 list-disc list-inside">
                     {selectedTheme.pros.map((pro, idx) => (
                       <li key={idx}>{pro}</li>
                     ))}
                   </ul>
                 </div>
-                
+
                 <div>
-                  <h5 className="font-medium text-red-700 dark:text-red-400">❌ Inconvénients</h5>
+                  <h5 className="font-medium text-red-700 dark:text-red-400"> Inconvénients</h5>
                   <ul className="text-sm text-gray-600 dark:text-gray-400 list-disc list-inside">
                     {selectedTheme.cons.map((con, idx) => (
                       <li key={idx}>{con}</li>
@@ -279,7 +279,7 @@ const ColorThemePreview = memo(() => {
 
             <div>
               <h4 className="font-semibold text-gray-900 dark:text-white mb-3">
-                🎯 Idéal Pour
+                 Idéal Pour
               </h4>
               <div className="flex flex-wrap gap-2">
                 {selectedTheme.bestFor.map((use, idx) => (
@@ -299,7 +299,7 @@ const ColorThemePreview = memo(() => {
                 <div className="grid grid-cols-5 gap-1 mb-2">
                   {Object.entries(selectedTheme.primary).map(([weight, color]) => (
                     <div key={weight} className="text-center">
-                      <div 
+                      <div
                         className="w-full h-8 rounded border border-gray-200 dark:border-gray-600"
                         style={{ backgroundColor: color }}
                       />
@@ -334,30 +334,30 @@ const ColorThemePreview = memo(() => {
       {/* Recommandations personnalisées */}
       <div className="bg-gradient-to-br from-blue-50 to-indigo-50 dark:from-blue-900/20 dark:to-indigo-900/20 rounded-xl p-6">
         <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-4">
-          🎯 Mes Recommandations pour Coach Sportif
+           Mes Recommandations pour Coach Sportif
         </h3>
-        
+
         <div className="grid md:grid-cols-3 gap-4 text-sm">
           <div className="bg-white dark:bg-gray-800 rounded-lg p-4">
-            <h4 className="font-semibold text-blue-600 dark:text-blue-400 mb-2">🥇 Coaching Premium</h4>
+            <h4 className="font-semibold text-blue-600 dark:text-blue-400 mb-2"> Coaching Premium</h4>
             <p className="text-gray-600 dark:text-gray-400">
-              <strong>Bleu Océan</strong> - Inspire confiance et professionnalisme. 
+              <strong>Bleu Océan</strong> - Inspire confiance et professionnalisme.
               Parfait pour une clientèle haut de gamme.
             </p>
           </div>
-          
+
           <div className="bg-white dark:bg-gray-800 rounded-lg p-4">
-            <h4 className="font-semibold text-green-600 dark:text-green-400 mb-2">🥈 Wellness/Nutrition</h4>
+            <h4 className="font-semibold text-green-600 dark:text-green-400 mb-2"> Wellness/Nutrition</h4>
             <p className="text-gray-600 dark:text-gray-400">
-              <strong>Vert Émeraude</strong> - Évoque santé et bien-être naturel. 
+              <strong>Vert Émeraude</strong> - Évoque santé et bien-être naturel.
               Idéal pour coaching holistique.
             </p>
           </div>
-          
+
           <div className="bg-white dark:bg-gray-800 rounded-lg p-4">
-            <h4 className="font-semibold text-orange-600 dark:text-orange-400 mb-2">🥉 Fitness Dynamique</h4>
+            <h4 className="font-semibold text-orange-600 dark:text-orange-400 mb-2"> Fitness Dynamique</h4>
             <p className="text-gray-600 dark:text-gray-400">
-              <strong>Orange Énergie</strong> - Pure motivation et énergie. 
+              <strong>Orange Énergie</strong> - Pure motivation et énergie.
               Parfait pour HIIT, CrossFit, fitness intense.
             </p>
           </div>

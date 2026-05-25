@@ -152,7 +152,7 @@ export class FirebaseBookingService {
       }
 
       const querySnapshot = await getDocs(q);
-      
+
       const bookings: Booking[] = querySnapshot.docs.map(doc => {
         const data = doc.data();
         return {
@@ -187,7 +187,7 @@ export class FirebaseBookingService {
   ): Promise<ApiResponse<Booking>> {
     try {
       const docRef = doc(firestore, this.collectionName, id);
-      
+
       // Vérification que la réservation existe
       const existingBooking = await this.getBookingById(id);
       if (!existingBooking.success) {
@@ -280,7 +280,7 @@ export class FirebaseBookingService {
       // Récupère les réservations existantes pour cette date
       const startOfDay = new Date(date);
       startOfDay.setHours(0, 0, 0, 0);
-      
+
       const endOfDay = new Date(date);
       endOfDay.setHours(23, 59, 59, 999);
 
@@ -305,15 +305,15 @@ export class FirebaseBookingService {
       const availableSlots: Date[] = [];
       const workStart = new Date(date);
       workStart.setHours(9, 0, 0, 0);
-      
+
       const workEnd = new Date(date);
       workEnd.setHours(18, 0, 0, 0);
 
       let currentSlot = new Date(workStart);
-      
+
       while (currentSlot < workEnd) {
         const slotEnd = new Date(currentSlot.getTime() + serviceDuration * 60000);
-        
+
         // Vérifie si le créneau est libre
         const isAvailable = !bookedSlots.some(bookedSlot => {
           const bookedEnd = new Date(bookedSlot.start.getTime() + bookedSlot.duration * 60000);
@@ -364,7 +364,7 @@ export class FirebaseBookingService {
     }
 
     const requestedSlot = bookingData.scheduledDate;
-    const isSlotAvailable = availableSlots.data!.some(slot => 
+    const isSlotAvailable = availableSlots.data!.some(slot =>
       Math.abs(slot.getTime() - requestedSlot.getTime()) < 60000 // 1 minute de tolérance
     );
 

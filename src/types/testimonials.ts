@@ -12,17 +12,17 @@ export interface Testimonial extends BaseEntity {
   isPublic: boolean;
   featured: boolean; // Pour mettre en avant certains témoignages
   tags: string[]; // Ex: ["perte de poids", "motivation", "résultats"]
-  
+
   // Médias
   beforeAfterImages?: BeforeAfterImages;
   videoTestimonial?: VideoTestimonial;
   clientPhoto?: string; // URL de la photo du client
-  
+
   // Métadonnées
   serviceType: string; // Type de service utilisé
   duration: string; // Durée d'accompagnement (ex: "3 mois")
   results?: ClientResults;
-  
+
   // Dates
   testimonialDate: Date;
   publishedAt?: Date;
@@ -67,29 +67,29 @@ export interface CoachingVideo extends BaseEntity {
   description: string;
   category: VideoCategory;
   tags: string[];
-  
+
   // Vidéo
   video: VideoTestimonial;
   thumbnail: string;
-  
+
   // Métadonnées
   difficulty: 'beginner' | 'intermediate' | 'advanced';
   duration: number; // durée en minutes
   equipment?: string[]; // Matériel nécessaire
   targetMuscles?: string[]; // Groupes musculaires ciblés
-  
+
   // Engagement
   views: number;
   likes: number;
-  
+
   // Visibilité
   isPublic: boolean;
   isPremium: boolean; // Pour clients premium seulement
-  
+
   publishedAt?: Date;
 }
 
-export type VideoCategory = 
+export type VideoCategory =
   | 'workout' // Séances d'entraînement
   | 'nutrition' // Conseils nutrition
   | 'motivation' // Vidéos motivation

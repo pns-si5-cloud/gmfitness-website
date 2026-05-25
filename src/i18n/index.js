@@ -23,21 +23,21 @@ i18n
         translation: en
       }
     },
-    
+
     // Langue par défaut
     fallbackLng: 'fr',
-    
+
     // Debug en développement
     debug: import.meta.env.DEV,
-    
+
     // Configuration du détecteur de langue
     detection: {
       order: [
-        'localStorage',     // 1. Préférence sauvegardée
-        'navigator',        // 2. Langue du navigateur
-        'htmlTag',          // 3. Attribut lang de <html>
-        'path',             // 4. URL path
-        'subdomain'         // 5. Sous-domaine
+        'localStorage', // 1. Préférence sauvegardée
+        'navigator', // 2. Langue du navigateur
+        'htmlTag', // 3. Attribut lang de <html>
+        'path', // 4. URL path
+        'subdomain' // 5. Sous-domaine
       ],
       caches: ['localStorage'], // Sauvegarde dans localStorage
       lookupLocalStorage: 'language', // Clé utilisée dans localStorage
@@ -51,10 +51,10 @@ i18n
 
     // Namespace par défaut
     defaultNS: 'translation',
-    
+
     // Configuration du chargement des traductions
     load: 'languageOnly', // Charge seulement 'fr' au lieu de 'fr-FR'
-    
+
     // Gestion des clés manquantes
     saveMissing: import.meta.env.DEV, // Log les clés manquantes en dev
     missingKeyHandler: (lng, ns, key) => {
@@ -69,7 +69,7 @@ i18n
 
     // Performance
     cleanCode: true, // Nettoie les codes de langue (fr-FR -> fr)
-    
+
     // Callbacks
     initImmediate: false, // Initialisation synchrone
   });

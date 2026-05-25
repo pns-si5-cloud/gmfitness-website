@@ -19,7 +19,7 @@
     },
     "stats": {
       "clients": "Clients Transformés",
-      "experience": "Années d'Expérience", 
+      "experience": "Années d'Expérience",
       "success": "Taux de Réussite"
     },
     "freeSession": {
@@ -45,7 +45,7 @@
         "description": "Séances personnalisées alliant renforcement, mobilité et bien-être mental. Approche holistique adaptée à vos besoins.",
         "features": {
           "custom": "Méthode holistique",
-          "psychology": "Coaching mental", 
+          "psychology": "Coaching mental",
           "mobility": "Mobilité & Pilates",
           "mindfulness": "Yoga & méditation"
         },
@@ -68,12 +68,12 @@
         }
       },
       "group": {
-        "title": "Coaching Collectif", 
+        "title": "Coaching Collectif",
         "description": "Séances en petit groupe (max 5 personnes) pour maintenir un suivi de qualité tout en bénéficiant de l'émulation collective.",
         "features": {
           "small": "Max 5 personnes",
           "quality": "Suivi personnalisé",
-          "affordable": "Prix accessible", 
+          "affordable": "Prix accessible",
           "motivation": "Émulation collective"
         },
         "price": "25€/séance"
@@ -109,7 +109,7 @@
     }
   },
   "about": {
-    "title": "👤 Qui suis-je ?",
+    "title": "Qui suis-je ?",
     "titleHighlight": "",
     "name": "Gilson Mendes",
     "role": "Coach Sportif Diplômé",
@@ -123,15 +123,15 @@
     },
     "achievements": {
       "certifications": {
-        "title": "🎓 Formations",
+        "title": "Formations",
         "items": ["Licence en psychologie", "Formations en yoga et Pilates", "BPJEPS Activités de la Forme"]
       },
       "specializations": {
-        "title": "💪 Spécialités", 
+        "title": "Spécialités",
         "items": ["Renforcement musculaire", "Mobilité", "Pilates & yoga", "Méditation", "Coaching mental"]
       },
       "philosophy": {
-        "title": "🔎 Mon Approche",
+        "title": "Mon Approche",
         "items": ["Équilibre corps et esprit en harmonie", "Personnalisation adaptée à vos objectifs", "Transformation durable et bienveillante"]
       }
     },
@@ -146,7 +146,7 @@
       "fields": {
         "name": "Nom complet",
         "email": "Email",
-        "phone": "Téléphone", 
+        "phone": "Téléphone",
         "service": "Service souhaité",
         "message": "Parlez-moi de vos objectifs",
         "namePlaceholder": "Votre nom complet",
@@ -162,29 +162,29 @@
         "selectedPlural": "objectifs sélectionnés"
       },
       "submit": {
-        "idle": "🚀 Réserver ma séance gratuite",
-        "submitting": "⏳ Envoi en cours...",
-        "success": "✅ Message envoyé !",
-        "error": "❌ Erreur - Réessayer"
+        "idle": "Réserver ma séance gratuite",
+        "submitting": "Envoi en cours...",
+        "success": "Message envoyé !",
+        "error": "Erreur - Réessayer"
       }
     },
     "objectives": [
-      "💪 Prendre du muscle",
-      "⚖️ Perdre du poids", 
-      "🏃‍♀️ Améliorer ma condition physique",
-      "🩹 Reprendre après une blessure",
-      "👰 Préparer un événement (mariage, vacances...)",
-      "😌 Réduire le stress",
-      "🧘‍♀️ Améliorer ma posture",
-      "🔄 Reprendre le sport après une pause",
-      "💯 Gagner en confiance en soi",
-      "🏋️‍♀️ Améliorer ma force",
-      "🎯 Perdre du ventre",
-      "✨ Tonifier mon corps",
-      "🫁 Améliorer mon endurance",
-      "🥗 Corriger mes habitudes alimentaires",
-      "📅 Me motiver à faire du sport régulièrement",
-      "🏆 Atteindre mes objectifs rapidement"
+      "Prendre du muscle",
+      "️ Perdre du poids",
+      "‍️ Améliorer ma condition physique",
+      "Reprendre après une blessure",
+      "Préparer un événement (mariage, vacances...)",
+      "Réduire le stress",
+      "‍️ Améliorer ma posture",
+      "Reprendre le sport après une pause",
+      "Gagner en confiance en soi",
+      "️‍️ Améliorer ma force",
+      "Perdre du ventre",
+      "Tonifier mon corps",
+      "Améliorer mon endurance",
+      "Corriger mes habitudes alimentaires",
+      "Me motiver à faire du sport régulièrement",
+      "Atteindre mes objectifs rapidement"
     ],
     "info": {
       "title": "Informations de Contact",
@@ -197,7 +197,7 @@
         "lines": ["06 17 04 35 99", "Appels & WhatsApp"]
       },
       "email": {
-        "title": "Email", 
+        "title": "Email",
         "lines": ["gilson.mendes.coach@gmail.com", "Réponse sous 24h"]
       },
       "hours": {
@@ -206,21 +206,21 @@
       }
     },
     "offer": {
-      "title": "🎁 Offre Spéciale",
+      "title": "Offre Spéciale",
       "description": "Séance découverte gratuite pour tous les nouveaux clients. Une évaluation complète et un programme personnalisé offerts !",
       "features": {
         "duration": "Durée : 1h",
-        "location": "À domicile ou en salle", 
+        "location": "À domicile ou en salle",
         "commitment": "Sans engagement"
       }
     },
     "social": {
-      "title": "📱 Réseaux Sociaux",
+      "title": "Réseaux Sociaux",
       "description": "Suivez mes conseils et transformations quotidiennes"
     },
     "map": {
       "description": "Découvrez les différents lieux où nous pouvons nous entraîner ensemble. Je me déplace également à votre domicile dans toute la région parisienne.",
-      "note": "📍 Déplacements possibles dans un rayon de 30km autour de Paris"
+      "note": "Déplacements possibles dans un rayon de 30km autour de Paris"
     }
   },
   "map": {
@@ -242,7 +242,7 @@
       },
       "park": {
         "name": "Parc des Tuileries",
-        "address": "Place de la Concorde, 75001 Paris", 
+        "address": "Place de la Concorde, 75001 Paris",
         "type": "Entraînement en extérieur",
         "features": ["Training outdoor", "Course à pied", "Exercices fonctionnels"]
       },
@@ -274,7 +274,7 @@
     },
     "legal": {
       "mentions": "Mentions Légales",
-      "terms": "Conditions Générales", 
+      "terms": "Conditions Générales",
       "privacy": "Politique de Confidentialité",
       "cookies": "Cookies"
     },
@@ -302,7 +302,7 @@
   },
   "theme": {
     "light": "Clair",
-    "dark": "Sombre", 
+    "dark": "Sombre",
     "system": "Système"
   },
   "language": {
@@ -349,7 +349,7 @@
     "beforeAfter": {
       "before": "AVANT",
       "after": "APRÈS",
-      "instruction": "👆 Glissez pour comparer"
+      "instruction": "Glissez pour comparer"
     },
     "results": {
       "title": "Résultats obtenus",
@@ -370,7 +370,7 @@
     "services": {
       "title": "Choisissez votre service",
       "personal": "Coaching Individuel",
-      "duo": "Coaching Duo", 
+      "duo": "Coaching Duo",
       "group": "Coaching Collectif"
     },
     "datetime": {
@@ -387,16 +387,16 @@
       "suggestions": "Suggestions rapides :"
     },
     "notesSuggestions": [
-      "🎯 Objectif de remise en forme",
-      "🏃‍♀️ Préparation d'un événement", 
-      "💪 Gain de masse musculaire",
-      "⚖️ Perte de poids",
-      "🏃 Préparation marathon/course",
-      "🤕 Rééducation post-blessure",
-      "🧘 Amélioration souplesse",
-      "👥 Séance en couple/famille",
-      "🏋️ Découverte musculation",
-      "🍎 Conseils nutrition inclus"
+      "Objectif de remise en forme",
+      "‍️ Préparation d'un événement",
+      "Gain de masse musculaire",
+      "️ Perte de poids",
+      "Préparation marathon/course",
+      "Rééducation post-blessure",
+      "Amélioration souplesse",
+      "Séance en couple/famille",
+      "️ Découverte musculation",
+      "Conseils nutrition inclus"
     ],
     "submit": "Confirmer la Réservation",
     "success": "Réservation envoyée avec succès !"
@@ -412,7 +412,7 @@
     "services": {
       "title": "Services",
       "personal": "Coaching Individuel",
-      "group": "Coaching Collectif", 
+      "group": "Coaching Collectif",
       "online": "Programmes en Ligne",
       "corporate": "Interventions Entreprises"
     },
@@ -433,7 +433,7 @@
     "legal": {
       "copyright": "Tous droits réservés.",
       "terms": "Mentions Légales",
-      "conditions": "Conditions Générales", 
+      "conditions": "Conditions Générales",
       "privacy": "Politique de Confidentialité",
       "cookies": "Cookies"
     },
@@ -447,40 +447,40 @@
       "title": "Séance Découverte Gratuite",
       "name": "Nom complet",
       "phone": "Téléphone",
-      "email": "Email", 
+      "email": "Email",
       "service": "Service souhaité",
       "message": "Message",
       "messagePlaceholder": "Ajoutez des détails : votre niveau actuel, vos disponibilités, contraintes particulières, expériences passées...",
-      "messageHint": "💬 Plus vous êtes précis, plus je pourrai vous proposer un programme adapté !",
-      "submit": "🚀 Réserver ma séance gratuite",
-      "submitting": "⏳ Envoi en cours...",
-      "success": "✅ Message envoyé !",
-      "error": "❌ Erreur - Réessayer"
+      "messageHint": "Plus vous êtes précis, plus je pourrai vous proposer un programme adapté !",
+      "submit": "Réserver ma séance gratuite",
+      "submitting": "Envoi en cours...",
+      "success": "Message envoyé !",
+      "error": "Erreur - Réessayer"
     },
     "objectives": [
-      "💪 Prendre du muscle",
-      "⚖️ Perdre du poids",
-      "🏃‍♀️ Améliorer ma condition physique", 
-      "🩹 Reprendre après une blessure",
-      "👰 Préparer un événement (mariage, vacances...)",
-      "😌 Réduire le stress",
-      "🧘‍♀️ Améliorer ma posture",
-      "🔄 Reprendre le sport après une pause",
-      "💯 Gagner en confiance en soi",
-      "🏋️‍♀️ Améliorer ma force",
-      "🎯 Perdre du ventre",
-      "✨ Tonifier mon corps",
-      "🫁 Améliorer mon endurance",
-      "🥗 Corriger mes habitudes alimentaires",
-      "📅 Me motiver à faire du sport régulièrement",
-      "🏆 Atteindre mes objectifs rapidement"
+      "Prendre du muscle",
+      "️ Perdre du poids",
+      "‍️ Améliorer ma condition physique",
+      "Reprendre après une blessure",
+      "Préparer un événement (mariage, vacances...)",
+      "Réduire le stress",
+      "‍️ Améliorer ma posture",
+      "Reprendre le sport après une pause",
+      "Gagner en confiance en soi",
+      "️‍️ Améliorer ma force",
+      "Perdre du ventre",
+      "Tonifier mon corps",
+      "Améliorer mon endurance",
+      "Corriger mes habitudes alimentaires",
+      "Me motiver à faire du sport régulièrement",
+      "Atteindre mes objectifs rapidement"
     ],
     "info": {
       "title": "Informations de Contact",
       "offer": {
-        "title": "🎁 Offre Spéciale",
+        "title": "Offre Spéciale",
         "description": "Première séance d'évaluation 100% gratuite pour tous les nouveaux clients. Aucun engagement, découvrez ma méthode sans risque !",
-        "features": "⭐ Bilan complet • 📋 Plan personnalisé • 🥗 Conseils nutrition"
+        "features": "⭐ Bilan complet • Plan personnalisé • Conseils nutrition"
       }
     },
     "social": {

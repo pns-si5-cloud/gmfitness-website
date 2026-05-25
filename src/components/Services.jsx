@@ -7,7 +7,7 @@ const Services = () => {
 
   const services = [
     {
-      icon: '💪',
+      icon: '',
       titleKey: 'services.items.personal.title',
       descriptionKey: 'services.items.personal.description',
       featuresKeys: [
@@ -19,7 +19,7 @@ const Services = () => {
       priceKey: 'services.items.personal.price',
     },
     {
-      icon: '👥',
+      icon: '',
       titleKey: 'services.items.group.title',
       descriptionKey: 'services.items.group.description',
       featuresKeys: [
@@ -31,7 +31,7 @@ const Services = () => {
       priceKey: 'services.items.group.price',
     },
     {
-      icon: '🏠',
+      icon: '',
       titleKey: 'services.items.online.title',
       descriptionKey: 'services.items.online.description',
       featuresKeys: [
@@ -43,7 +43,7 @@ const Services = () => {
       priceKey: 'services.items.online.price',
     },
     {
-      icon: '🏢',
+      icon: '',
       titleKey: 'services.items.corporate.title',
       descriptionKey: 'services.items.corporate.description',
       featuresKeys: [
@@ -92,7 +92,7 @@ const Services = () => {
               <ul className="space-y-2 mb-8 list-none p-0 m-0">
                 {service.featuresKeys.map((featureKey) => (
                   <li key={featureKey} className="flex items-start gap-2 text-sm text-[var(--color-text-muted)]">
-                    <span className="text-accent shrink-0" aria-hidden="true">✓</span>
+                    <span className="text-accent shrink-0" aria-hidden="true"></span>
                     {t(featureKey)}
                   </li>
                 ))}

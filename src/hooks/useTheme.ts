@@ -17,7 +17,7 @@ export function useTheme() {
    */
   const detectSystemTheme = useCallback((): 'light' | 'dark' => {
     if (typeof window === 'undefined') return 'light';
-    
+
     return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
   }, []);
 
@@ -34,7 +34,7 @@ export function useTheme() {
     // Applique le thème au DOM
     if (typeof window !== 'undefined') {
       const root = document.documentElement;
-      
+
       if (resolved === 'dark') {
         root.classList.add('dark');
         root.setAttribute('data-theme', 'dark');
@@ -83,14 +83,14 @@ export function useTheme() {
     if (typeof window === 'undefined') return;
 
     const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
-    
+
     const handleChange = () => {
       updateResolvedTheme();
     };
 
     // Écoute les changements
     mediaQuery.addEventListener('change', handleChange);
-    
+
     // Initialise le thème
     updateResolvedTheme();
 
@@ -116,9 +116,9 @@ export function useTheme() {
 
   return {
     // État actuel
-    theme: storedTheme,           // Mode sélectionné (light/dark/system)
-    resolvedTheme,                // Thème réellement appliqué (light/dark)
-    systemTheme,                  // Thème préféré du système
+    theme: storedTheme, // Mode sélectionné (light/dark/system)
+    resolvedTheme, // Thème réellement appliqué (light/dark)
+    systemTheme, // Thème préféré du système
     isDark: resolvedTheme === 'dark',
     isLight: resolvedTheme === 'light',
     isSystemMode: storedTheme === 'system',
@@ -131,10 +131,10 @@ export function useTheme() {
     // Helpers
     getThemeIcon: () => {
       switch (storedTheme) {
-        case 'light': return '☀️';
-        case 'dark': return '🌙';
-        case 'system': return '🖥️';
-        default: return '🖥️';
+        case 'light': return '️';
+        case 'dark': return '';
+        case 'system': return '️';
+        default: return '️';
       }
     },
 

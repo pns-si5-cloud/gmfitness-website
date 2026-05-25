@@ -13,7 +13,7 @@ export function useBookings() {
   const [availableSlots, setAvailableSlots] = useState<Date[]>([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  
+
   const { user } = useAuth();
   const bookingService = FirebaseBookingService.getInstance();
 
@@ -35,7 +35,7 @@ export function useBookings() {
 
     try {
       const result = await bookingService.getUserBookings(user.uid, options);
-      
+
       if (result.success && result.data) {
         setBookings(result.data);
       } else {
@@ -105,8 +105,8 @@ export function useBookings() {
 
       if (result.success && result.data) {
         // Met à jour la réservation dans la liste
-        setBookings(prev => 
-          prev.map(booking => 
+        setBookings(prev =>
+          prev.map(booking =>
             booking.id === id ? result.data! : booking
           )
         );
@@ -142,8 +142,8 @@ export function useBookings() {
 
       if (result.success && result.data) {
         // Met à jour le statut dans la liste
-        setBookings(prev => 
-          prev.map(booking => 
+        setBookings(prev =>
+          prev.map(booking =>
             booking.id === id ? { ...booking, status: 'cancelled' } : booking
           )
         );
@@ -177,7 +177,7 @@ export function useBookings() {
 
     try {
       const result = await bookingService.getAvailableSlots(coachId, date, serviceDuration);
-      
+
       if (result.success && result.data) {
         setAvailableSlots(result.data);
       } else {
@@ -205,8 +205,8 @@ export function useBookings() {
   const getUpcomingBookings = useCallback(() => {
     const now = new Date();
     return bookings
-      .filter(booking => 
-        booking.scheduledDate > now && 
+      .filter(booking =>
+        booking.scheduledDate > now &&
         (booking.status === 'pending' || booking.status === 'confirmed')
       )
       .sort((a, b) => a.scheduledDate.getTime() - b.scheduledDate.getTime());
@@ -218,9 +218,9 @@ export function useBookings() {
   const getBookingHistory = useCallback(() => {
     const now = new Date();
     return bookings
-      .filter(booking => 
-        booking.scheduledDate < now || 
-        booking.status === 'completed' || 
+      .filter(booking =>
+        booking.scheduledDate < now ||
+        booking.status === 'completed' ||
         booking.status === 'cancelled'
       )
       .sort((a, b) => b.scheduledDate.getTime() - a.scheduledDate.getTime());

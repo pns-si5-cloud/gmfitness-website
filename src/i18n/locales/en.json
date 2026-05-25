@@ -43,7 +43,7 @@
         "description": "Personalized sessions combining strength, mobility, and mental well-being. Holistic approach adapted to your needs.",
         "features": {
           "custom": "Holistic method",
-          "psychology": "Mental coaching", 
+          "psychology": "Mental coaching",
           "mobility": "Mobility & Pilates",
           "mindfulness": "Yoga & meditation"
         },
@@ -66,12 +66,12 @@
         }
       },
       "group": {
-        "title": "Group Training", 
+        "title": "Group Training",
         "description": "Small group sessions (max 5 people) to maintain quality follow-up while benefiting from collective motivation.",
         "features": {
           "small": "Max 5 people",
           "quality": "Personalized follow-up",
-          "affordable": "Affordable price", 
+          "affordable": "Affordable price",
           "motivation": "Group motivation"
         },
         "price": "€25/session"
@@ -107,7 +107,7 @@
     }
   },
   "about": {
-    "title": "👤 Who am I?",
+    "title": "Who am I?",
     "titleHighlight": "",
     "name": "Gilson Mendes",
     "role": "Certified Fitness Coach",
@@ -121,15 +121,15 @@
     },
     "achievements": {
       "certifications": {
-        "title": "🎓 Education",
+        "title": "Education",
         "items": ["Bachelor's degree in psychology", "Yoga and Pilates training", "BPJEPS Physical Activities"]
       },
       "specializations": {
-        "title": "💪 Specialties",
+        "title": "Specialties",
         "items": ["Strength training", "Mobility", "Pilates & yoga", "Meditation", "Mental coaching"]
       },
       "philosophy": {
-        "title": "🔎 My Approach",
+        "title": "My Approach",
         "items": ["Body and mind balance in harmony", "Personalization adapted to your goals", "Sustainable and caring transformation"]
       }
     },
@@ -160,29 +160,29 @@
         "selectedPlural": "goals selected"
       },
       "submit": {
-        "idle": "🚀 Book my free session",
-        "submitting": "⏳ Sending...",
-        "success": "✅ Message sent!",
-        "error": "❌ Error - Try again"
+        "idle": "Book my free session",
+        "submitting": "Sending...",
+        "success": "Message sent!",
+        "error": "Error - Try again"
       }
     },
     "objectives": [
-      "💪 Build muscle",
-      "⚖️ Lose weight", 
-      "🏃‍♀️ Improve fitness",
-      "🩹 Recovery after injury",
-      "👰 Prepare for event (wedding, vacation...)",
-      "😌 Reduce stress",
-      "🧘‍♀️ Improve posture",
-      "🔄 Get back to exercise after break",
-      "💯 Gain self-confidence",
-      "🏋️‍♀️ Improve strength",
-      "🎯 Lose belly fat",
-      "✨ Tone my body",
-      "🫁 Improve endurance",
-      "🥗 Fix eating habits",
-      "📅 Get motivated to exercise regularly",
-      "🏆 Reach goals quickly"
+      "Build muscle",
+      "️ Lose weight",
+      "‍️ Improve fitness",
+      "Recovery after injury",
+      "Prepare for event (wedding, vacation...)",
+      "Reduce stress",
+      "‍️ Improve posture",
+      "Get back to exercise after break",
+      "Gain self-confidence",
+      "️‍️ Improve strength",
+      "Lose belly fat",
+      "Tone my body",
+      "Improve endurance",
+      "Fix eating habits",
+      "Get motivated to exercise regularly",
+      "Reach goals quickly"
     ],
     "info": {
       "title": "Contact Information",
@@ -191,7 +191,7 @@
         "lines": ["French Riviera", "Travel possible"]
       },
       "phone": {
-        "title": "Phone", 
+        "title": "Phone",
         "lines": ["06 17 04 35 99", "Calls & WhatsApp"]
       },
       "email": {
@@ -204,7 +204,7 @@
       }
     },
     "offer": {
-      "title": "🎁 Special Offer",
+      "title": "Special Offer",
       "description": "Free discovery session for all new clients. Complete assessment and personalized program offered!",
       "features": {
         "duration": "Duration: 1h",
@@ -213,12 +213,12 @@
       }
     },
     "social": {
-      "title": "📱 Social Media",
+      "title": "Social Media",
       "description": "Follow my daily advice and transformations"
     },
     "map": {
       "description": "Discover the different places where we can train together. I also travel to your home throughout the French Riviera.",
-      "note": "📍 Travel possible throughout the Côte d'Azur region"
+      "note": "Travel possible throughout the Côte d'Azur region"
     }
   },
   "map": {
@@ -347,7 +347,7 @@
     "beforeAfter": {
       "before": "BEFORE",
       "after": "AFTER",
-      "instruction": "👆 Drag to compare"
+      "instruction": "Drag to compare"
     },
     "results": {
       "title": "Results achieved",
@@ -363,10 +363,10 @@
   },
   "booking": {
     "title": "Book a",
-    "titleHighlight": "Session", 
+    "titleHighlight": "Session",
     "subtitle": "Choose your service, time slot and book online. Instant email confirmation.",
     "services": {
-      "title": "Choose your service", 
+      "title": "Choose your service",
       "personal": "Individual Training",
       "duo": "Duo Training",
       "group": "Group Training"
@@ -385,16 +385,16 @@
       "suggestions": "Quick suggestions:"
     },
     "notesSuggestions": [
-      "🎯 Fitness goal",
-      "🏃‍♀️ Event preparation",
-      "💪 Muscle gain", 
-      "⚖️ Weight loss",
-      "🏃 Marathon/race preparation",
-      "🤕 Post-injury rehabilitation",
-      "🧘 Flexibility improvement",
-      "👥 Couple/family session",
-      "🏋️ Discover weight training",
-      "🍎 Nutrition advice included"
+      "Fitness goal",
+      "‍️ Event preparation",
+      "Muscle gain",
+      "️ Weight loss",
+      "Marathon/race preparation",
+      "Post-injury rehabilitation",
+      "Flexibility improvement",
+      "Couple/family session",
+      "️ Discover weight training",
+      "Nutrition advice included"
     ],
     "submit": "Confirm Booking",
     "success": "Booking sent successfully!"
@@ -415,7 +415,7 @@
       "corporate": "Corporate Interventions"
     },
     "navigation": {
-      "title": "Navigation", 
+      "title": "Navigation",
       "about": "About",
       "services": "Services",
       "contact": "Contact",
@@ -432,7 +432,7 @@
       "copyright": "All rights reserved.",
       "terms": "Legal Notice",
       "conditions": "Terms & Conditions",
-      "privacy": "Privacy Policy", 
+      "privacy": "Privacy Policy",
       "cookies": "Cookies"
     },
     "backToTop": "Back to top"
@@ -449,36 +449,36 @@
       "service": "Desired service",
       "message": "Message",
       "messagePlaceholder": "Add details: your current level, availability, specific constraints, past experiences...",
-      "messageHint": "💬 The more specific you are, the better I can propose an adapted program!",
-      "submit": "🚀 Book my free session",
-      "submitting": "⏳ Sending...",
-      "success": "✅ Message sent!",
-      "error": "❌ Error - Try again"
+      "messageHint": "The more specific you are, the better I can propose an adapted program!",
+      "submit": "Book my free session",
+      "submitting": "Sending...",
+      "success": "Message sent!",
+      "error": "Error - Try again"
     },
     "objectives": [
-      "💪 Build muscle",
-      "⚖️ Lose weight",
-      "🏃‍♀️ Improve fitness",
-      "🩹 Recovery after injury",
-      "👰 Prepare for an event (wedding, vacation...)",
-      "😌 Reduce stress",
-      "🧘‍♀️ Improve posture",
-      "🔄 Get back to sports after a break",
-      "💯 Gain self-confidence",
-      "🏋️‍♀️ Improve strength",
-      "🎯 Lose belly fat",
-      "✨ Tone my body",
-      "🫁 Improve endurance",
-      "🥗 Fix eating habits",
-      "📅 Stay motivated for regular exercise",
-      "🏆 Reach goals quickly"
+      "Build muscle",
+      "️ Lose weight",
+      "‍️ Improve fitness",
+      "Recovery after injury",
+      "Prepare for an event (wedding, vacation...)",
+      "Reduce stress",
+      "‍️ Improve posture",
+      "Get back to sports after a break",
+      "Gain self-confidence",
+      "️‍️ Improve strength",
+      "Lose belly fat",
+      "Tone my body",
+      "Improve endurance",
+      "Fix eating habits",
+      "Stay motivated for regular exercise",
+      "Reach goals quickly"
     ],
     "info": {
       "title": "Contact Information",
       "offer": {
-        "title": "🎁 Special Offer",
+        "title": "Special Offer",
         "description": "First assessment session 100% free for all new clients. No commitment, discover my method risk-free!",
-        "features": "⭐ Complete assessment • 📋 Personalized plan • 🥗 Nutrition advice"
+        "features": "⭐ Complete assessment • Personalized plan • Nutrition advice"
       }
     },
     "social": {

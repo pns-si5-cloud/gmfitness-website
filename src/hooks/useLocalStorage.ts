@@ -8,14 +8,14 @@ export function useLocalStorage<T>(
   key: string,
   initialValue: T
 ): [T, (value: T | ((prevValue: T) => T)) => void, () => void] {
-  
+
   // État pour stocker la valeur
   const [storedValue, setStoredValue] = useState<T>(() => {
     try {
       if (typeof window === 'undefined') {
         return initialValue;
       }
-      
+
       const item = window.localStorage.getItem(key);
       return item ? JSON.parse(item) : initialValue;
     } catch (error) {
@@ -29,12 +29,12 @@ export function useLocalStorage<T>(
     try {
       // Permet d'utiliser une fonction callback comme avec useState
       const valueToStore = value instanceof Function ? value(storedValue) : value;
-      
+
       setStoredValue(valueToStore);
-      
+
       if (typeof window !== 'undefined') {
         window.localStorage.setItem(key, JSON.stringify(valueToStore));
-        
+
         // Dispatch custom event pour synchroniser entre onglets
         window.dispatchEvent(new CustomEvent('localStorage', {
           detail: { key, newValue: valueToStore }
@@ -49,10 +49,10 @@ export function useLocalStorage<T>(
   const removeValue = useCallback(() => {
     try {
       setStoredValue(initialValue);
-      
+
       if (typeof window !== 'undefined') {
         window.localStorage.removeItem(key);
-        
+
         // Dispatch custom event
         window.dispatchEvent(new CustomEvent('localStorage', {
           detail: { key, newValue: null }

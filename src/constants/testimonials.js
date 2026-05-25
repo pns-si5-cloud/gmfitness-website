@@ -44,7 +44,7 @@ export const SAMPLE_TESTIMONIALS = [
       'endurance': '+150%'
     }
   },
-  
+
   {
     clientName: 'Thomas Dubois',
     clientAge: 35,
